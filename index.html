@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta http-equiv="refresh" content="60">
+<title>GC27 · Votos y cuentas falsas</title>
+<style>
+:root { --page:#f9f9f9; --surface:#ffffff; --ink:#191919; --ink2:#666666; --grid:#e7e7e7; --axis:#c2c2c2;
+  --b:#257de0; --j:#f47230; --crit:#dc3c3d; --warn:#fbb315; --good:#006c10; }
+@media (prefers-color-scheme: dark) { :root { --page:#0b0b0b; --surface:#191919; --ink:#efefef; --ink2:#9c9c9c;
+  --grid:#303030; --axis:#474747; --b:#338ced; --j:#e76624; --good:#53c556; } }
+* { box-sizing:border-box }
+body { margin:0; background:var(--page); color:var(--ink); font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif; }
+main { max-width:1100px; margin:0 auto; padding:28px 20px 60px; }
+h1 { font-size:22px; margin:0 0 4px } h2 { font-size:16px; margin:0 } h3 { font-size:15px; margin:0 0 12px }
+.muted, .sub { color:var(--ink2) } .sub { font-size:13px; margin-bottom:10px }
+.lead { font-size:16px; margin:14px 0 20px }
+.grid2 { display:grid; grid-template-columns:1fr 1fr; gap:16px }
+@media (max-width:760px) { .grid2 { grid-template-columns:1fr } }
+.card { background:var(--surface); border:1px solid var(--grid); border-radius:12px; padding:18px 20px; margin-bottom:16px }
+.tribu-head { display:flex; align-items:center; gap:8px; margin-bottom:6px }
+.sw { display:inline-block; width:10px; height:10px; border-radius:3px; margin-right:6px; vertical-align:baseline }
+.sw-benjamin, .fill-benjamin { background:var(--b) } .sw-juda, .fill-juda { background:var(--j) }
+.hero { font-size:40px; font-weight:650; letter-spacing:-.5px; font-variant-numeric:tabular-nums }
+.bar-track { height:8px; background:var(--grid); border-radius:4px; overflow:hidden; margin-bottom:14px }
+.bar-fill { height:100%; border-radius:0 4px 4px 0 }
+.kv { display:grid; grid-template-columns:auto 1fr; gap:6px 14px; margin:0 }
+.kv dt { color:var(--ink2) } .kv dd { margin:0; text-align:right; font-variant-numeric:tabular-nums }
+.row { display:grid; grid-template-columns:190px 1fr 56px 74px 120px; align-items:center; gap:10px; padding:5px 4px; border-radius:6px }
+.row:hover { background:var(--grid) }
+.user { color:var(--ink); text-decoration:none; overflow:hidden; text-overflow:ellipsis; white-space:nowrap }
+.user:hover { text-decoration:underline }
+.hbar { height:14px } .hfill { height:100%; border-radius:0 4px 4px 0; min-width:2px }
+.num { text-align:right; font-variant-numeric:tabular-nums } .tag { color:var(--ink2); font-size:12px }
+.badge { font-size:12px; padding:2px 8px; border-radius:999px; border:1px solid var(--axis); white-space:nowrap; justify-self:start }
+.badge-falsa { border-color:var(--crit); color:var(--crit); font-weight:600 }
+.badge-sosp { border-color:var(--warn); color:var(--ink) }
+.badge-real { color:var(--ink2) } .badge-pend { color:var(--ink2); border-style:dashed }
+table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums }
+th, td { padding:7px 8px; border-bottom:1px solid var(--grid); text-align:left }
+th { color:var(--ink2); font-weight:500; font-size:12px } .r { text-align:right }
+td a { color:var(--ink) }
+.legend { display:flex; gap:16px; color:var(--ink2); font-size:12px; margin-bottom:10px }
+footer { color:var(--ink2); font-size:12px; margin-top:8px }
+</style></head><body><main>
+<h1>Campamento GC27 · Votos y cuentas falsas</h1>
+<div class="muted">Actualizado 17-12-2026 11:46 · conteo oficial de Instagram: 2026-12-17 11:46:29 · la página se recarga sola cada minuto</div>
+<div class="lead">Va ganando <b>Judá</b> por 2.413 votos</div>
+<div class="grid2">
+        <section class="card tribu-benjamin">
+          <div class="tribu-head"><span class="sw sw-benjamin"></span><h2>Tribu Benjamín</h2></div>
+          <div class="hero">108.377</div>
+          <div class="sub">votos (comentarios) según Instagram</div>
+          <div class="bar-track"><div class="bar-fill fill-benjamin" style="width:97.8%"></div></div>
+          <dl class="kv">
+            <dt>Comentarios analizados</dt><dd>8.771 <span class="muted">(8,1%)</span></dd>
+            <dt>Personas distintas</dt><dd>64</dd>
+            <dt>Cuentas falsas</dt><dd><b>1</b> <span class="muted">· 63 comentarios (0,7%)</span></dd>
+            <dt>Cuentas sospechosas</dt><dd>2 <span class="muted">· 704 comentarios (8,0%)</span></dd>
+            <dt>Votos sin cuentas falsas (estimado)</dt><dd><b>107.598</b></dd>
+          </dl>
+        </section>
+        <section class="card tribu-juda">
+          <div class="tribu-head"><span class="sw sw-juda"></span><h2>Tribu Judá</h2></div>
+          <div class="hero">110.790</div>
+          <div class="sub">votos (comentarios) según Instagram</div>
+          <div class="bar-track"><div class="bar-fill fill-juda" style="width:100.0%"></div></div>
+          <dl class="kv">
+            <dt>Comentarios analizados</dt><dd>8.688 <span class="muted">(7,8%)</span></dd>
+            <dt>Personas distintas</dt><dd>90</dd>
+            <dt>Cuentas falsas</dt><dd><b>8</b> <span class="muted">· 1.244 comentarios (14,3%)</span></dd>
+            <dt>Cuentas sospechosas</dt><dd>0 <span class="muted">· 0 comentarios (0,0%)</span></dd>
+            <dt>Votos sin cuentas falsas (estimado)</dt><dd><b>94.926</b></dd>
+          </dl>
+        </section></div>
+
+<section class="card">
+  <h3>Quiénes más comentan (top 20, ambas tribus)</h3>
+  <div class="legend"><span><span class="sw sw-benjamin"></span>Benjamín</span><span><span class="sw sw-juda"></span>Judá</span>
+  <span>Pasa el mouse sobre una fila para ver el perfil; clic en el nombre abre Instagram</span></div>
+  
+        <div class="row" title="cocu_martita · 964 comentarios · 945 seguidores, 2327 seguidos, 18 posts">
+          <a class="user" href="https://www.instagram.com/cocu_martita/" target="_blank">cocu_martita</a>
+          <div class="hbar"><div class="hfill fill-juda" style="width:100.0%"></div></div>
+          <span class="num">964</span>
+          <span class="tag">Judá</span>
+          <span class="badge badge-real">✓ Real</span>
+        </div>
+        <div class="row" title="belenri0s · 766 comentarios · 1270 seguidores, 1229 seguidos, 24 posts">
+          <a class="user" href="https://www.instagram.com/belenri0s/" target="_blank">belenri0s</a>
+          <div class="hbar"><div class="hfill fill-benjamin" style="width:79.5%"></div></div>
+          <span class="num">766</span>
+          <span class="tag">Benjamín</span>
+          <span class="badge badge-real">✓ Real</span>
+        </div>
+        <div class="row" title="influenciapentecostal_lf · 612 comentarios · 440 seguidores, 197 seguidos, 42 posts">
+          <a class="user" href="https://www.instagram.com/influenciapentecostal_lf/" target="_blank">influenciapentecostal_lf</a>
+          <div class="hbar"><div class="hfill fill-benjamin" style="width:63.5%"></div></div>
+          <span class="num">612</span>
+          <span class="tag">Benjamín</span>
+          <span class="badge badge-real">✓ Real</span>
+        </div>
+        <div class="row" title="pablo_rios_v · 606 comentarios · 406 seguidores, 288 seguidos, 55 posts">
+          <a class="user" href="https://www.instagram.com/pablo_rios_v/" target="_blank">pablo_rios_v</a>
+          <div class="hbar"><div class="hfill fill-benjamin" style="width:62.9%"></div></div>
+          <span class="num">606</span>
+          <span class="tag">Benjamín</span>
+          <span class="badge badge-real">✓ Real</span>
+        </div>
+        <div class="row" title="rosssi.zabala · 496 comentarios · 1487 seguidores, 1695 seguidos, 18 posts">
+          <a class="user" href="https://www.instagram.com/rosssi.zabala/" target="_blank">rosssi.zabala</a>
+          <div class="hbar"><div class="hfill fill-benjamin" style="width:51.5%"></div></div>
+          <span class="num">496</span>
+          <span class="tag">Benjamín</span>
+          <span class="badge badge-real">✓ Real</span>
+        </div>
+        <div class="row" title="samuelgonzalezlc · 488 comentarios · 620 seguidores, 1528 seguidos, 6 posts">
+          <a class="user" href="https://www.instagram.com/samuelgonzalezlc/" target="_blank">samuelgonzalezlc</a>
+          <div class="hbar"><div class="hfill fill-juda" style="width:50.6%"></div></div>
+          <span class="num">488</span>
+          <span class="tag">Judá</span>
+          <span class="badge badge-real">✓ Real</span>
+        </div>
+        <div class="row" title="bacaobutaca · 480 comentarios · 5 seguidores, 7 seguidos, 36 posts">
+          <a class="user" href="https://www.instagram.com/bacaobutaca/" target="_blank">bacaobutaca</a>
+          <div class="hbar"><div class="hfill fill-benjamin" style="width:49.8%"></div></div>
+          <span class="num">480</span>
+          <span class="tag">Benjamín</span>
+          <span class="badge badge-sosp">◐ Sospechosa</span>
+        </div>
+        <div class="row" title="ipulaflorida · 421 comentarios · 4049 seguidores, 234 seguidos, 513 posts">
+          <a class="user" href="https://www.instagram.com/ipulaflorida/" target="_blank">ipulaflorida</a>
+          <div class="hbar"><div class="hfill fill-benjamin" style="width:43.7%"></div></div>
+          <span class="num">421</span>
+          <span class="tag">Benjamín</span>
+          <span class="badge badge-real">✓ Real</span>
+        </div>
+        <div class="row" title="d.rojas.m · 386 comentarios · 236 seguidores, 270 seguidos, 36 posts">
+          <a class="user" href="https://www.instagram.com/d.rojas.m/" target="_blank">d.rojas.m</a>
+          <div class="hbar"><div class="hfill fill-benjamin" style="width:40.0%"></div></div>
+          <span class="num">386</span>
+          <span class="tag">Benjamín</span>
+          <span class="badge badge-real">✓ Real</span>
+        </div>
+        <div class="row" title="elenaparra31 · 371 comentarios · 193 seguidores, 846 seguidos, 20 posts">
+          <a class="user" href="https://www.instagram.com/elenaparra31/" target="_blank">elenaparra31</a>
+          <div class="hbar"><div class="hfill fill-benjamin" style="width:38.5%"></div></div>
+          <span class="num">371</span>
+          <span class="tag">Benjamín</span>
+          <span class="badge badge-real">✓ Real</span>
+        </div>
+        <div class="row" title="nicolasgutierrezalegria · 340 comentarios · 347 seguidores, 1152 seguidos, 60 posts">
+          <a class="user" href="https://www.instagram.com/nicolasgutierrezalegria/" target="_blank">nicolasgutierrezalegria</a>
+          <div class="hbar"><div class="hfill fill-benjamin" style="width:35.3%"></div></div>
+          <span class="num">340</span>
+          <span class="tag">Benjamín</span>
+          <span class="badge badge-real">✓ Real</span>
+        </div>
+        <div class="row" title="juli.rg25 · 337 comentarios · 817 seguidores, 779 seguidos, 62 posts">
+          <a class="user" href="https://www.instagram.com/juli.rg25/" target="_blank">juli.rg25</a>
+          <div class="hbar"><div class="hfill fill-benjamin" style="width:35.0%"></div></div>
+          <span class="num">337</span>
+          <span class="tag">Benjamín</span>
+          <span class="badge badge-real">✓ Real</span>
+        </div>
+        <div class="row" title="key015_carvajals · 320 comentarios · 158 seguidores, 242 seguidos, 6 posts">
+          <a class="user" href="https://www.instagram.com/key015_carvajals/" target="_blank">key015_carvajals</a>
+          <div class="hbar"><div class="hfill fill-juda" style="width:33.2%"></div></div>
+          <span class="num">320</span>
+          <span class="tag">Judá</span>
+          <span class="badge badge-real">✓ Real</span>
+        </div>
+        <div class="row" title="ipu_sanclemente · 316 comentarios · 175 seguidores, 9 seguidos, 39 posts">
+          <a class="user" href="https://www.instagram.com/ipu_sanclemente/" target="_blank">ipu_sanclemente</a>
+          <div class="hbar"><div class="hfill fill-benjamin" style="width:32.8%"></div></div>
+          <span class="num">316</span>
+          <span class="tag">Benjamín</span>
+          <span class="badge badge-real">✓ Real</span>
+        </div>
+        <div class="row" title="_catitaa1 · 313 comentarios · 140 seguidores, 373 seguidos, 6 posts">
+          <a class="user" href="https://www.instagram.com/_catitaa1/" target="_blank">_catitaa1</a>
+          <div class="hbar"><div class="hfill fill-juda" style="width:32.5%"></div></div>
+          <span class="num">313</span>
+          <span class="tag">Judá</span>
+          <span class="badge badge-real">✓ Real</span>
+        </div>
+        <div class="row" title="salemriosm · 293 comentarios · 1373 seguidores, 998 seguidos, 57 posts">
+          <a class="user" href="https://www.instagram.com/salemriosm/" target="_blank">salemriosm</a>
+          <div class="hbar"><div class="hfill fill-juda" style="width:30.4%"></div></div>
+          <span class="num">293</span>
+          <span class="tag">Judá</span>
+          <span class="badge badge-real">✓ Real</span>
+        </div>
+        <div class="row" title="miliciouus · 290 comentarios · 422 seguidores, 847 seguidos, 31 posts">
+          <a class="user" href="https://www.instagram.com/miliciouus/" target="_blank">miliciouus</a>
+          <div class="hbar"><div class="hfill fill-juda" style="width:30.1%"></div></div>
+          <span class="num">290</span>
+          <span class="tag">Judá</span>
+          <span class="badge badge-real">✓ Real</span>
+        </div>
+        <div class="row" title="wolf.6500871 · 289 comentarios · 0 seguidores, 0 seguidos, 0 posts">
+          <a class="user" href="https://www.instagram.com/wolf.6500871/" target="_blank">wolf.6500871</a>
+          <div class="hbar"><div class="hfill fill-juda" style="width:30.0%"></div></div>
+          <span class="num">289</span>
+          <span class="tag">Judá</span>
+          <span class="badge badge-falsa">⚠ Falsa</span>
+        </div>
+        <div class="row" title="acajose_09 · 277 comentarios · 826 seguidores, 1878 seguidos, 170 posts">
+          <a class="user" href="https://www.instagram.com/acajose_09/" target="_blank">acajose_09</a>
+          <div class="hbar"><div class="hfill fill-benjamin" style="width:28.7%"></div></div>
+          <span class="num">277</span>
+          <span class="tag">Benjamín</span>
+          <span class="badge badge-real">✓ Real</span>
+        </div>
+        <div class="row" title="sopacitou · 276 comentarios · 124 seguidores, 236 seguidos, 0 posts">
+          <a class="user" href="https://www.instagram.com/sopacitou/" target="_blank">sopacitou</a>
+          <div class="hbar"><div class="hfill fill-juda" style="width:28.6%"></div></div>
+          <span class="num">276</span>
+          <span class="tag">Judá</span>
+          <span class="badge badge-real">✓ Real</span>
+        </div>
+</section>
+
+<section class="card">
+  <h3>Cuentas falsas y sospechosas</h3>
+  <div class="muted" style="margin-bottom:10px">Falsa = la cuenta ya no existe, o tiene menos de 10 seguidores, menos de 10 seguidos y 0 posts.
+  Sospechosa = cumple 2 de esos 3. Perfiles revisados: 141 de 154.</div>
+  <table><thead><tr><th>Usuario</th><th>Tribu</th><th class="r">Comentarios</th><th class="r">Seguidores</th><th class="r">Seguidos</th><th class="r">Posts</th><th>Veredicto</th></tr></thead>
+  <tbody><tr><td><a href='https://www.instagram.com/wolf.6500871/' target='_blank'>wolf.6500871</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>289</td><td class='r'>0</td><td class='r'>0</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr><td><a href='https://www.instagram.com/rhino.5588362/' target='_blank'>rhino.5588362</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>239</td><td class='r'>0</td><td class='r'>0</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr><td><a href='https://www.instagram.com/rabbit.50851398/' target='_blank'>rabbit.50851398</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>197</td><td class='r'>0</td><td class='r'>0</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr><td><a href='https://www.instagram.com/m.a.i.t.e.ortiz/' target='_blank'>m.a.i.t.e.ortiz</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>139</td><td class='r'>0</td><td class='r'>2</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr><td><a href='https://www.instagram.com/maite7fer.o/' target='_blank'>maite7fer.o</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>126</td><td class='r'>1</td><td class='r'>2</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr><td><a href='https://www.instagram.com/ma.ite.f/' target='_blank'>ma.ite.f</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>112</td><td class='r'>2</td><td class='r'>4</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr><td><a href='https://www.instagram.com/hamster.8857474/' target='_blank'>hamster.8857474</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>78</td><td class='r'>0</td><td class='r'>0</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr><td><a href='https://www.instagram.com/mai.27.ortiz/' target='_blank'>mai.27.ortiz</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>64</td><td class='r'>1</td><td class='r'>4</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr><td><a href='https://www.instagram.com/siempre_benja_tribu/' target='_blank'>siempre_benja_tribu</a></td><td><span class='sw sw-benjamin'></span>Benjamín</td><td class='r'>63</td><td class='r'>0</td><td class='r'>2</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr><td><a href='https://www.instagram.com/bacaobutaca/' target='_blank'>bacaobutaca</a></td><td><span class='sw sw-benjamin'></span>Benjamín</td><td class='r'>480</td><td class='r'>5</td><td class='r'>7</td><td class='r'>36</td><td><span class='badge badge-sosp'>◐ Sospechosa</span></td></tr><tr><td><a href='https://www.instagram.com/crew_sanchezescobar/' target='_blank'>crew_sanchezescobar</a></td><td><span class='sw sw-benjamin'></span>Benjamín</td><td class='r'>224</td><td class='r'>1</td><td class='r'>3</td><td class='r'>320</td><td><span class='badge badge-sosp'>◐ Sospechosa</span></td></tr></tbody></table>
+</section>
+<footer>"Votos sin cuentas falsas" = votos oficiales menos la proporción de comentarios de cuentas falsas en lo analizado (estimación).
+Fuente: comentarios descargados con Instaloader (17.459 hasta ahora).</footer>
+</main></body></html>
