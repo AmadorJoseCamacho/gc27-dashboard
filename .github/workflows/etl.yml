@@ -1,0 +1,77 @@
+name: ETL comentarios y cuentas falsas
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # cada hora
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: etl
+  cancel-in-progress: false
+
+env:
+  GC27_DATOS: ${{ github.workspace }}/_datos
+  DATA_KEY: ${{ secrets.DATA_KEY }}
+  IG_USER: ${{ secrets.IG_USER }}
+  IG_SESSIONID: ${{ secrets.IG_SESSIONID }}
+  IG_CSRFTOKEN: ${{ secrets.IG_CSRFTOKEN }}
+  GH_TOKEN: ${{ github.token }}
+
+jobs:
+  etl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: .github/workflows/etl.yml
+      - run: pip install instaloader==4.16.1 pandas cryptography
+
+      - name: Traer datos cifrados
+        id: traer
+        run: |
+          gh release download datos -p datos.enc -D /tmp
+          python etl/boveda.py abrir /tmp/datos.enc "$GC27_DATOS"
+
+      - name: Bajar comentarios nuevos
+        if: env.IG_SESSIONID != ''
+        continue-on-error: true
+        run: |
+          python etl/bajar_comentarios.py benjamin --minutos 25
+          python etl/bajar_comentarios.py juda --minutos 25
+
+      - name: Revisar perfiles nuevos
+        if: env.IG_SESSIONID != ''
+        continue-on-error: true
+        working-directory: etl
+        run: |
+          python -c "import cuentas_falsas as cf; cf.revisar_faltantes(cf.cargar_comentarios()['username'].unique().tolist(), None, cf.ids_por_usuario(), minutos=15)"
+
+      - name: Regenerar tablero
+        working-directory: etl
+        run: python dashboard.py --una-vez
+
+      - name: Guardar datos cifrados
+        if: always() && steps.traer.outcome == 'success'
+        run: |
+          python etl/boveda.py cerrar "$GC27_DATOS" /tmp/datos.enc
+          gh release upload datos /tmp/datos.enc --clobber
+
+      - name: Publicar tablero
+        run: |
+          git config user.name "gc27-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          git diff --cached --quiet && exit 0
+          git commit -m "Tablero $(TZ=America/Santiago date +'%d-%m %H:%M')"
+          for i in 1 2 3; do
+            git pull --rebase -q && git push -q && exit 0
+            sleep 5
+          done
+          exit 1

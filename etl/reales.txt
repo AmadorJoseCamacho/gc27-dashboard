@@ -1,0 +1,6 @@
+# Cuentas que conoces como personas reales: una por linea (con o sin @).
+# Salen de la tabla de cuentas falsas aunque cumplan la regla.
+isabel10589
+bartolome_allennm.lover
+reindeer.77369263
+perezedgarleandromoreno
