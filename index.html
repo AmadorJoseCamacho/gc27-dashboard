@@ -54,12 +54,12 @@ svg.horas .xd { font-size:11px; fill:var(--ink) } svg.horas .dl { stroke:var(--a
 details summary { cursor:pointer; margin-top:10px; font-size:13px }
 </style></head><body><main>
 <h1>Campamento GC27 · Votos y cuentas falsas</h1>
-<div class="muted">Actualizado 18-12-2026 10:00 · conteo oficial de Instagram: 2026-12-18 10:00:03 · la página se recarga sola cada minuto</div>
-<div class="lead">Va ganando <b>Benjamín</b> por 22.327 votos</div>
+<div class="muted">Análisis de comentarios (PC): 18-12-2026 10:04 · conteo oficial de Instagram (nube): <span id="hora-oficial">2026-12-18 10:00:03</span> · la página se recarga sola cada minuto</div>
+<div class="lead" id="lider">Va ganando <b>Benjamín</b> por 22.327 votos</div>
 <div class="grid2">
         <section class="card tribu-benjamin">
           <div class="tribu-head"><span class="sw sw-benjamin"></span><h2>Tribu Benjamín</h2></div>
-          <div class="hero">200.976</div>
+          <div class="hero" id="hero-benjamin">200.976</div>
           <div class="sub">votos (comentarios) según Instagram</div>
           <div class="bar-track"><div class="bar-fill fill-benjamin" style="width:100.0%"></div></div>
           <dl class="kv">
@@ -72,7 +72,7 @@ details summary { cursor:pointer; margin-top:10px; font-size:13px }
         </section>
         <section class="card tribu-juda">
           <div class="tribu-head"><span class="sw sw-juda"></span><h2>Tribu Judá</h2></div>
-          <div class="hero">178.649</div>
+          <div class="hero" id="hero-juda">178.649</div>
           <div class="sub">votos (comentarios) según Instagram</div>
           <div class="bar-track"><div class="bar-fill fill-juda" style="width:88.9%"></div></div>
           <dl class="kv">
@@ -89,15 +89,109 @@ details summary { cursor:pointer; margin-top:10px; font-size:13px }
   <h3>¿A qué hora votan más? Votos oficiales por hora (hora de Chile)</h3>
   <div class="legend"><span><span class="sw sw-benjamin"></span>Benjamín</span><span><span class="sw sw-juda"></span>Judá</span>
   <span><span class="sw sw-nodata"></span>sin datos</span><span>Pasa el mouse sobre una hora para ver los números</span></div>
-  <div style="margin-bottom:8px">Horas con más votos: <b>jue 15:00</b> (16.275 votos), <b>jue 16:00</b> (13.355 votos), <b>jue 13:00</b> (12.207 votos).</div>
-  <svg viewBox="0 0 1000 290" class="horas" role="img" aria-label="Votos oficiales por hora"><line x1="54" x2="994" y1="232.0" y2="232.0" class="ax"/><text x="48" y="236.0" class="yt">0</text><line x1="54" x2="994" y1="210.6" y2="210.6" class="gl"/><text x="48" y="214.6" class="yt">1.000</text><line x1="54" x2="994" y1="189.2" y2="189.2" class="gl"/><text x="48" y="193.2" class="yt">2.000</text><line x1="54" x2="994" y1="167.8" y2="167.8" class="gl"/><text x="48" y="171.8" class="yt">3.000</text><line x1="54" x2="994" y1="146.4" y2="146.4" class="gl"/><text x="48" y="150.4" class="yt">4.000</text><line x1="54" x2="994" y1="125.0" y2="125.0" class="gl"/><text x="48" y="129.0" class="yt">5.000</text><line x1="54" x2="994" y1="103.6" y2="103.6" class="gl"/><text x="48" y="107.6" class="yt">6.000</text><line x1="54" x2="994" y1="82.2" y2="82.2" class="gl"/><text x="48" y="86.2" class="yt">7.000</text><line x1="54" x2="994" y1="60.8" y2="60.8" class="gl"/><text x="48" y="64.8" class="yt">8.000</text><line x1="54" x2="994" y1="39.4" y2="39.4" class="gl"/><text x="48" y="43.4" class="yt">9.000</text><line x1="54" x2="994" y1="18.0" y2="18.0" class="gl"/><text x="48" y="22.0" class="yt">10.000</text><g class="hg"><rect x="54.0" y="18" width="39.2" height="214" class="nodata"/><title>jue 17-12 11:00 · sin datos (el PC estaba apagado o sin internet)</title></g><text x="54.0" y="266" class="xd">jue 17-12</text><g class="hg"><rect x="93.2" y="18" width="39.2" height="214" class="hit"/><title>jue 17-12 12:00–12:59 · Benjamín 4.029 · Judá 2.428 votos</title><path class="fill-benjamin" d="M95.2,232 V148.8 Q95.2,145.8 98.2,145.8 H108.7 Q111.7,145.8 111.7,148.8 V232 Z"/><path class="fill-juda" d="M113.7,232 V183.0 Q113.7,180.0 116.7,180.0 H127.3 Q130.3,180.0 130.3,183.0 V232 Z"/></g><text x="112.7" y="249" class="xt">12h</text><g class="hg"><rect x="132.3" y="18" width="39.2" height="214" class="hit"/><title>jue 17-12 13:00–13:59 · Benjamín 6.366 · Judá 5.841 votos</title><path class="fill-benjamin" d="M134.3,232 V98.8 Q134.3,95.8 137.3,95.8 H147.9 Q150.9,95.8 150.9,98.8 V232 Z"/><path class="fill-juda" d="M152.9,232 V110.0 Q152.9,107.0 155.9,107.0 H166.5 Q169.5,107.0 169.5,110.0 V232 Z"/></g><g class="hg"><rect x="171.5" y="18" width="39.2" height="214" class="hit"/><title>jue 17-12 14:00–14:59 · Benjamín 3.879 · Judá 3.401 votos</title><path class="fill-benjamin" d="M173.5,232 V152.0 Q173.5,149.0 176.5,149.0 H187.1 Q190.1,149.0 190.1,152.0 V232 Z"/><path class="fill-juda" d="M192.1,232 V162.2 Q192.1,159.2 195.1,159.2 H205.7 Q208.7,159.2 208.7,162.2 V232 Z"/></g><g class="hg"><rect x="210.7" y="18" width="39.2" height="214" class="hit"/><title>jue 17-12 15:00–15:59 · Benjamín 7.064 · Judá 9.210 votos</title><path class="fill-benjamin" d="M212.7,232 V83.8 Q212.7,80.8 215.7,80.8 H226.2 Q229.2,80.8 229.2,83.8 V232 Z"/><path class="fill-juda" d="M231.2,232 V37.9 Q231.2,34.9 234.2,34.9 H244.8 Q247.8,34.9 247.8,37.9 V232 Z"/></g><text x="230.2" y="249" class="xt">15h</text><g class="hg"><rect x="249.8" y="18" width="39.2" height="214" class="hit"/><title>jue 17-12 16:00–16:59 · Benjamín 4.157 · Judá 9.198 votos</title><path class="fill-benjamin" d="M251.8,232 V146.0 Q251.8,143.0 254.8,143.0 H265.4 Q268.4,143.0 268.4,146.0 V232 Z"/><path class="fill-juda" d="M270.4,232 V38.2 Q270.4,35.2 273.4,35.2 H284.0 Q287.0,35.2 287.0,38.2 V232 Z"/></g><g class="hg"><rect x="289.0" y="18" width="39.2" height="214" class="hit"/><title>jue 17-12 17:00–17:59 · Benjamín 4.160 · Judá 2.224 votos</title><path class="fill-benjamin" d="M291.0,232 V146.0 Q291.0,143.0 294.0,143.0 H304.6 Q307.6,143.0 307.6,146.0 V232 Z"/><path class="fill-juda" d="M309.6,232 V187.4 Q309.6,184.4 312.6,184.4 H323.2 Q326.2,184.4 326.2,187.4 V232 Z"/></g><g class="hg"><rect x="328.2" y="18" width="39.2" height="214" class="hit"/><title>jue 17-12 18:00–18:59 · Benjamín 3.350 · Judá 3.039 votos</title><path class="fill-benjamin" d="M330.2,232 V163.3 Q330.2,160.3 333.2,160.3 H343.7 Q346.7,160.3 346.7,163.3 V232 Z"/><path class="fill-juda" d="M348.7,232 V170.0 Q348.7,167.0 351.7,167.0 H362.3 Q365.3,167.0 365.3,170.0 V232 Z"/></g><text x="347.7" y="249" class="xt">18h</text><g class="hg"><rect x="367.3" y="18" width="39.2" height="214" class="hit"/><title>jue 17-12 19:00–19:59 · Benjamín 2.447 · Judá 3.103 votos</title><path class="fill-benjamin" d="M369.3,232 V182.6 Q369.3,179.6 372.3,179.6 H382.9 Q385.9,179.6 385.9,182.6 V232 Z"/><path class="fill-juda" d="M387.9,232 V168.6 Q387.9,165.6 390.9,165.6 H401.5 Q404.5,165.6 404.5,168.6 V232 Z"/></g><g class="hg"><rect x="406.5" y="18" width="39.2" height="214" class="hit"/><title>jue 17-12 20:00–20:59 · Benjamín 1.507 · Judá 1.463 votos (medido 31 min, llevado a 1 hora)</title><path class="fill-benjamin" d="M408.5,232 V202.7 Q408.5,199.7 411.5,199.7 H422.1 Q425.1,199.7 425.1,202.7 V232 Z"/><path class="fill-juda" d="M427.1,232 V203.7 Q427.1,200.7 430.1,200.7 H440.7 Q443.7,200.7 443.7,203.7 V232 Z"/></g><g class="hg"><rect x="445.7" y="18" width="39.2" height="214" class="nodata"/><title>jue 17-12 21:00 · sin datos (el PC estaba apagado o sin internet)</title></g><text x="465.2" y="249" class="xt">21h</text><g class="hg"><rect x="484.8" y="18" width="39.2" height="214" class="nodata"/><title>jue 17-12 22:00 · sin datos (el PC estaba apagado o sin internet)</title></g><g class="hg"><rect x="524.0" y="18" width="39.2" height="214" class="nodata"/><title>jue 17-12 23:00 · sin datos (el PC estaba apagado o sin internet)</title></g><g class="hg"><rect x="563.2" y="18" width="39.2" height="214" class="nodata"/><title>vie 18-12 00:00 · sin datos (el PC estaba apagado o sin internet)</title></g><text x="582.8" y="249" class="xt">00h</text><text x="563.2" y="266" class="xd">vie 18-12</text><line x1="563.2" x2="563.2" y1="18" y2="254" class="dl"/><g class="hg"><rect x="602.3" y="18" width="39.2" height="214" class="nodata"/><title>vie 18-12 01:00 · sin datos (el PC estaba apagado o sin internet)</title></g><g class="hg"><rect x="641.5" y="18" width="39.2" height="214" class="nodata"/><title>vie 18-12 02:00 · sin datos (el PC estaba apagado o sin internet)</title></g><g class="hg"><rect x="680.7" y="18" width="39.2" height="214" class="nodata"/><title>vie 18-12 03:00 · sin datos (el PC estaba apagado o sin internet)</title></g><text x="700.2" y="249" class="xt">03h</text><g class="hg"><rect x="719.8" y="18" width="39.2" height="214" class="nodata"/><title>vie 18-12 04:00 · sin datos (el PC estaba apagado o sin internet)</title></g><g class="hg"><rect x="759.0" y="18" width="39.2" height="214" class="nodata"/><title>vie 18-12 05:00 · sin datos (el PC estaba apagado o sin internet)</title></g><g class="hg"><rect x="798.2" y="18" width="39.2" height="214" class="nodata"/><title>vie 18-12 06:00 · sin datos (el PC estaba apagado o sin internet)</title></g><text x="817.8" y="249" class="xt">06h</text><g class="hg"><rect x="837.3" y="18" width="39.2" height="214" class="hit"/><title>vie 18-12 07:00–07:59 · Benjamín 976 · Judá 249 votos (medido 42 min, llevado a 1 hora)</title><path class="fill-benjamin" d="M839.3,232 V214.1 Q839.3,211.1 842.3,211.1 H852.9 Q855.9,211.1 855.9,214.1 V232 Z"/><path class="fill-juda" d="M857.9,232 V229.7 Q857.9,226.7 860.9,226.7 H871.5 Q874.5,226.7 874.5,229.7 V232 Z"/></g><g class="hg"><rect x="876.5" y="18" width="39.2" height="214" class="hit"/><title>vie 18-12 08:00–08:59 · Benjamín 1.127 · Judá 471 votos</title><path class="fill-benjamin" d="M878.5,232 V210.9 Q878.5,207.9 881.5,207.9 H892.1 Q895.1,207.9 895.1,210.9 V232 Z"/><path class="fill-juda" d="M897.1,232 V224.9 Q897.1,221.9 900.1,221.9 H910.7 Q913.7,221.9 913.7,224.9 V232 Z"/></g><g class="hg"><rect x="915.7" y="18" width="39.2" height="214" class="hit"/><title>vie 18-12 09:00–09:59 · Benjamín 2.815 · Judá 1.836 votos</title><path class="fill-benjamin" d="M917.7,232 V174.8 Q917.7,171.8 920.7,171.8 H931.2 Q934.2,171.8 934.2,174.8 V232 Z"/><path class="fill-juda" d="M936.2,232 V195.7 Q936.2,192.7 939.2,192.7 H949.8 Q952.8,192.7 952.8,195.7 V232 Z"/></g><text x="935.2" y="249" class="xt">09h</text><g class="hg"><rect x="954.8" y="18" width="39.2" height="214" class="nodata"/><title>vie 18-12 10:00 · sin datos (el PC estaba apagado o sin internet)</title></g></svg>
+  <div id="vh-picos" style="margin-bottom:8px">Cargando…</div>
+  <svg id="vh-svg" viewBox="0 0 1000 290" class="horas" role="img" aria-label="Votos oficiales por hora"></svg>
   <details><summary class="muted">Ver tabla por hora</summary>
   <div class="tablewrap"><table><thead><tr><th>Hora</th><th class="r">Benjamín</th><th class="r">Judá</th></tr></thead>
-  <tbody><tr><td>vie 18-12 10:00</td><td class='r muted' colspan='2'>sin datos</td></tr><tr><td>vie 18-12 09:00</td><td class='r'>2.815</td><td class='r'>1.836</td></tr><tr><td>vie 18-12 08:00</td><td class='r'>1.127</td><td class='r'>471</td></tr><tr><td>vie 18-12 07:00</td><td class='r'>976</td><td class='r'>249</td></tr><tr><td>vie 18-12 06:00</td><td class='r muted' colspan='2'>sin datos</td></tr><tr><td>vie 18-12 05:00</td><td class='r muted' colspan='2'>sin datos</td></tr><tr><td>vie 18-12 04:00</td><td class='r muted' colspan='2'>sin datos</td></tr><tr><td>vie 18-12 03:00</td><td class='r muted' colspan='2'>sin datos</td></tr><tr><td>vie 18-12 02:00</td><td class='r muted' colspan='2'>sin datos</td></tr><tr><td>vie 18-12 01:00</td><td class='r muted' colspan='2'>sin datos</td></tr><tr><td>vie 18-12 00:00</td><td class='r muted' colspan='2'>sin datos</td></tr><tr><td>jue 17-12 23:00</td><td class='r muted' colspan='2'>sin datos</td></tr><tr><td>jue 17-12 22:00</td><td class='r muted' colspan='2'>sin datos</td></tr><tr><td>jue 17-12 21:00</td><td class='r muted' colspan='2'>sin datos</td></tr><tr><td>jue 17-12 20:00</td><td class='r'>1.507</td><td class='r'>1.463</td></tr><tr><td>jue 17-12 19:00</td><td class='r'>2.447</td><td class='r'>3.103</td></tr><tr><td>jue 17-12 18:00</td><td class='r'>3.350</td><td class='r'>3.039</td></tr><tr><td>jue 17-12 17:00</td><td class='r'>4.160</td><td class='r'>2.224</td></tr><tr><td>jue 17-12 16:00</td><td class='r'>4.157</td><td class='r'>9.198</td></tr><tr><td>jue 17-12 15:00</td><td class='r'>7.064</td><td class='r'>9.210</td></tr><tr><td>jue 17-12 14:00</td><td class='r'>3.879</td><td class='r'>3.401</td></tr><tr><td>jue 17-12 13:00</td><td class='r'>6.366</td><td class='r'>5.841</td></tr><tr><td>jue 17-12 12:00</td><td class='r'>4.029</td><td class='r'>2.428</td></tr><tr><td>jue 17-12 11:00</td><td class='r muted' colspan='2'>sin datos</td></tr></tbody></table></div></details>
+  <tbody id="vh-tabla"></tbody></table></div></details>
   <div class="muted" style="font-size:12px;margin-top:6px">Sale del <b>conteo oficial</b> de Instagram (incluye los comentarios que Instagram esconde):
-  diferencia entre lecturas tomadas cada 5–10 min. Las horas en gris no tienen lecturas (12 en las últimas 48 h).
+  diferencia entre lecturas que toma GitHub cada ~5 min, aunque el PC esté apagado. <span id="vh-nota"></span>
   Si Instagram borra comentarios en una hora, esa hora muestra menos.</div>
 </section>
+<script>
+(async function () {
+  var POSTS = ['benjamin', 'juda'], H = 3600e3, NS = 'http://www.w3.org/2000/svg';
+  var DIAS = ['dom', 'lun', 'mar', 'mié', 'jue', 'vie', 'sáb'];
+  var nf = new Intl.NumberFormat('es-CL', {maximumFractionDigits: 0});
+  var partes = function (ms) {
+    var o = {};
+    new Intl.DateTimeFormat('en-GB', {timeZone: 'America/Santiago', weekday: 'short', day: '2-digit', month: '2-digit',
+      hour: '2-digit', minute: '2-digit', hourCycle: 'h23'}).formatToParts(new Date(ms)).forEach(function (p) { o[p.type] = p.value; });
+    o.dia = DIAS[['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(o.weekday)];
+    return o;
+  };
+  var txt;
+  try { txt = await (await fetch('datos/historial.csv?t=' + Date.now(), {cache: 'no-store'})).text(); }
+  catch (e) { document.getElementById('vh-picos').textContent = 'No se pudo cargar el historial.'; return; }
+  var filas = txt.trim().split(/\r?\n/).slice(1).map(function (l) {
+    var c = l.split(','); return {t: Date.parse(c[0]), benjamin: +c[1], juda: +c[2], fuente: c[3]};
+  }).filter(function (r) { return !isNaN(r.t); }).sort(function (a, b) { return a.t - b.t; });
+  if (filas.length < 2) return;
+
+  // tarjetas: ultimo conteo oficial
+  var ult = filas[filas.length - 1];
+  POSTS.forEach(function (k) { var el = document.getElementById('hero-' + k); if (el) el.textContent = nf.format(ult[k]); });
+  var lider = document.getElementById('lider');
+  if (lider) {
+    var g = ult.benjamin >= ult.juda ? 'Benjamín' : 'Judá';
+    lider.innerHTML = 'Va ganando <b>' + g + '</b> por ' + nf.format(Math.abs(ult.benjamin - ult.juda)) + ' votos';
+  }
+  var hu = document.getElementById('hora-oficial'); if (hu) { var pu = partes(ult.t); hu.textContent = pu.day + '-' + pu.month + ' ' + pu.hour + ':' + pu.minute; }
+
+  // repartir la diferencia entre lecturas en cada hora
+  var fin = Math.floor(Date.now() / H) * H, ini = Math.max(Math.floor(filas[0].t / H) * H, fin - 47 * H);
+  var n = Math.round((fin - ini) / H) + 1, cub = new Array(n).fill(0), vot = {benjamin: new Array(n).fill(0), juda: new Array(n).fill(0)};
+  for (var i = 1; i < filas.length; i++) {
+    var a = filas[i - 1], b = filas[i], dur = b.t - a.t;
+    if (dur <= 0 || dur > 35 * 60e3 || a.fuente !== b.fuente) continue;
+    for (var t = a.t; t < b.t;) {
+      var hb = Math.floor(t / H) * H, t2 = Math.min(b.t, hb + H), j = Math.round((hb - ini) / H);
+      if (j >= 0 && j < n) {
+        cub[j] += (t2 - t) / 60e3;
+        POSTS.forEach(function (k) { vot[k][j] += (b[k] - a[k]) * (t2 - t) / dur; });
+      }
+      t = t2;
+    }
+  }
+  var ok = cub.map(function (m) { return m >= 20; });
+  var tasa = {};
+  POSTS.forEach(function (k) { tasa[k] = vot[k].map(function (v, j) { return ok[j] ? Math.max(0, v / cub[j] * 60) : 0; }); });
+
+  // escala
+  var mx = Math.max(1, Math.max.apply(null, tasa.benjamin.concat(tasa.juda)));
+  var paso = Math.pow(10, Math.floor(Math.log10(mx))), tope = Math.ceil(mx / paso) * paso;
+  if (tope / paso < 4 && paso >= 2) paso /= 2;
+  var W = 1000, x0 = 54, y0 = 18, y1 = 232, gw = (W - 6 - x0) / n, bw = Math.max((gw - 4) / 2 - 1, 1);
+  var alto = function (v) { return (y1 - y0) * v / tope; };
+  var svg = document.getElementById('vh-svg'), s = '';
+  for (var v = 0; v <= tope + 1e-9; v += paso) {
+    var y = y1 - alto(v);
+    s += '<line x1="' + x0 + '" x2="' + (W - 6) + '" y1="' + y.toFixed(1) + '" y2="' + y.toFixed(1) + '" class="' + (v === 0 ? 'ax' : 'gl') + '"/>' +
+         '<text x="' + (x0 - 6) + '" y="' + (y + 4).toFixed(1) + '" class="yt">' + nf.format(v) + '</text>';
+  }
+  var tabla = '', sin = 0, picos = [];
+  for (var j = 0; j < n; j++) {
+    var ms = ini + j * H, p = partes(ms), gx = x0 + j * gw, et = p.dia + ' ' + p.day + '-' + p.month + ' ' + p.hour + ':00';
+    var tip = ok[j] ? et + ' · Benjamín ' + nf.format(tasa.benjamin[j]) + ' · Judá ' + nf.format(tasa.juda[j]) + ' votos' +
+              (cub[j] < 50 ? ' (medido ' + Math.round(cub[j]) + ' min, llevado a 1 hora)' : '')
+            : et + ' · sin datos';
+    if (!ok[j]) sin++; else picos.push([tasa.benjamin[j] + tasa.juda[j], p.dia + ' ' + p.hour + ':00']);
+    s += '<g class="hg"><rect x="' + gx.toFixed(1) + '" y="' + y0 + '" width="' + gw.toFixed(1) + '" height="' + (y1 - y0) +
+         '" class="' + (ok[j] ? 'hit' : 'nodata') + '"/><title>' + tip + '</title>';
+    if (ok[j]) POSTS.forEach(function (k, q) {
+      var val = tasa[k][j]; if (val <= 0) return;
+      var x = gx + 2 + q * (bw + 2), a = Math.max(alto(val), 2), r = Math.min(3, bw / 2, a), top = y1 - a;
+      s += '<path class="fill-' + k + '" d="M' + x.toFixed(1) + ',' + y1 + ' V' + (top + r).toFixed(1) + ' Q' + x.toFixed(1) + ',' + top.toFixed(1) + ' ' +
+           (x + r).toFixed(1) + ',' + top.toFixed(1) + ' H' + (x + bw - r).toFixed(1) + ' Q' + (x + bw).toFixed(1) + ',' + top.toFixed(1) + ' ' +
+           (x + bw).toFixed(1) + ',' + (top + r).toFixed(1) + ' V' + y1 + ' Z"/>';
+    });
+    s += '</g>';
+    if (+p.hour % 3 === 0) s += '<text x="' + (gx + gw / 2).toFixed(1) + '" y="' + (y1 + 17) + '" class="xt">' + p.hour + 'h</text>';
+    if (+p.hour === 0 || j === 0) {
+      s += '<text x="' + gx.toFixed(1) + '" y="' + (y1 + 34) + '" class="xd">' + p.dia + ' ' + p.day + '-' + p.month + '</text>';
+      if (j) s += '<line x1="' + gx.toFixed(1) + '" x2="' + gx.toFixed(1) + '" y1="' + y0 + '" y2="' + (y1 + 22) + '" class="dl"/>';
+    }
+    tabla = '<tr><td>' + et + '</td>' + (ok[j] ? '<td class="r">' + nf.format(tasa.benjamin[j]) + '</td><td class="r">' + nf.format(tasa.juda[j]) + '</td>'
+            : '<td class="r muted" colspan="2">sin datos</td>') + '</tr>' + tabla;
+  }
+  svg.innerHTML = s;
+  document.getElementById('vh-tabla').innerHTML = tabla;
+  picos.sort(function (a, b) { return b[0] - a[0]; });
+  document.getElementById('vh-picos').innerHTML = 'Horas con más votos: ' + (picos.slice(0, 3).map(function (q) {
+    return '<b>' + q[1] + '</b> (' + nf.format(q[0]) + ' votos)'; }).join(', ') || '–') + '.';
+  document.getElementById('vh-nota').textContent = sin ? 'Las horas en gris no tienen lecturas (' + sin + ' en las últimas 48 h).' : '';
+})();
+</script>
 
 <section class="card">
   <h3>Quiénes más comentan (top 20, ambas tribus)</h3>
