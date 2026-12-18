@@ -44,179 +44,198 @@ footer { color:var(--ink2); font-size:12px; margin-top:8px }
 .pager { display:flex; align-items:center; justify-content:center; gap:14px; margin-top:12px; color:var(--ink2); font-size:13px }
 .pager button { background:var(--surface); color:var(--ink); border:1px solid var(--axis); border-radius:8px; padding:6px 12px; cursor:pointer; font:inherit }
 .pager button:disabled { opacity:.4; cursor:default }
+svg.horas { width:100%; height:auto; display:block }
+svg.horas .gl { stroke:var(--grid); stroke-width:1 } svg.horas .ax { stroke:var(--axis); stroke-width:1 }
+svg.horas text { fill:var(--ink2); font-size:12px } svg.horas .yt { text-anchor:end } svg.horas .xt { text-anchor:middle }
+svg.horas .fill-benjamin { fill:var(--b) } svg.horas .fill-juda { fill:var(--j) }
+svg.horas .hit { fill:transparent } svg.horas .hg:hover .hit { fill:var(--grid); opacity:.6 }
+details summary { cursor:pointer; margin-top:10px; font-size:13px }
 </style></head><body><main>
 <h1>Campamento GC27 · Votos y cuentas falsas</h1>
-<div class="muted">Actualizado 18-12-2026 09:43 · conteo oficial de Instagram: 2026-12-18 09:41:30 · la página se recarga sola cada minuto</div>
-<div class="lead">Va ganando <b>Benjamín</b> por 22.413 votos</div>
+<div class="muted">Actualizado 18-12-2026 09:53 · conteo oficial de Instagram: 2026-12-18 09:53:08 · la página se recarga sola cada minuto</div>
+<div class="lead">Va ganando <b>Benjamín</b> por 22.271 votos</div>
 <div class="grid2">
         <section class="card tribu-benjamin">
           <div class="tribu-head"><span class="sw sw-benjamin"></span><h2>Tribu Benjamín</h2></div>
-          <div class="hero">200.312</div>
+          <div class="hero">200.660</div>
           <div class="sub">votos (comentarios) según Instagram</div>
           <div class="bar-track"><div class="bar-fill fill-benjamin" style="width:100.0%"></div></div>
           <dl class="kv">
-            <dt>Comentarios analizados</dt><dd>61.367 <span class="muted">(30,6%)</span></dd>
-            <dt>Personas distintas</dt><dd>229</dd>
+            <dt>Comentarios analizados</dt><dd>62.496 <span class="muted">(31,1%)</span></dd>
+            <dt>Personas distintas</dt><dd>231</dd>
             <dt>Cuentas falsas</dt><dd><b>6</b> <span class="muted">· 1.439 comentarios (2,3%)</span></dd>
-            <dt>Cuentas sospechosas</dt><dd>8 <span class="muted">· 5.162 comentarios (8,4%)</span></dd>
-            <dt>Votos sin cuentas falsas (estimado)</dt><dd><b>195.614</b></dd>
+            <dt>Cuentas sospechosas</dt><dd>8 <span class="muted">· 5.224 comentarios (8,4%)</span></dd>
+            <dt>Votos sin cuentas falsas (estimado)</dt><dd><b>196.039</b></dd>
           </dl>
         </section>
         <section class="card tribu-juda">
           <div class="tribu-head"><span class="sw sw-juda"></span><h2>Tribu Judá</h2></div>
-          <div class="hero">177.899</div>
+          <div class="hero">178.389</div>
           <div class="sub">votos (comentarios) según Instagram</div>
-          <div class="bar-track"><div class="bar-fill fill-juda" style="width:88.8%"></div></div>
+          <div class="bar-track"><div class="bar-fill fill-juda" style="width:88.9%"></div></div>
           <dl class="kv">
-            <dt>Comentarios analizados</dt><dd>30.229 <span class="muted">(17,0%)</span></dd>
+            <dt>Comentarios analizados</dt><dd>30.229 <span class="muted">(16,9%)</span></dd>
             <dt>Personas distintas</dt><dd>159</dd>
             <dt>Cuentas falsas</dt><dd><b>11</b> <span class="muted">· 4.703 comentarios (15,6%)</span></dd>
             <dt>Cuentas sospechosas</dt><dd>3 <span class="muted">· 581 comentarios (1,9%)</span></dd>
-            <dt>Votos sin cuentas falsas (estimado)</dt><dd><b>150.221</b></dd>
+            <dt>Votos sin cuentas falsas (estimado)</dt><dd><b>150.635</b></dd>
           </dl>
         </section></div>
+
+
+<section class="card">
+  <h3>¿A qué hora comentan más? (hora de Chile)</h3>
+  <div class="legend"><span><span class="sw sw-benjamin"></span>Benjamín</span><span><span class="sw sw-juda"></span>Judá</span>
+  <span>Pasa el mouse sobre una hora para ver los números</span></div>
+  <div style="margin-bottom:8px">Horas peak (ambas tribus): <b>23:00</b> (17,2%), <b>00:00</b> (14,0%), <b>22:00</b> (12,9%). <span class="sw sw-benjamin"></span>Benjamín: más a las <b>23:00</b> · <span class="sw sw-juda"></span>Judá: más a las <b>00:00</b></div>
+  <svg viewBox="0 0 1000 270" class="horas" role="img" aria-label="Comentarios por hora del día"><line x1="48" x2="994" y1="232.0" y2="232.0" class="ax"/><text x="42" y="236.0" class="yt">0</text><line x1="48" x2="994" y1="178.5" y2="178.5" class="gl"/><text x="42" y="182.5" class="yt">5.000</text><line x1="48" x2="994" y1="125.0" y2="125.0" class="gl"/><text x="42" y="129.0" class="yt">10.000</text><line x1="48" x2="994" y1="71.5" y2="71.5" class="gl"/><text x="42" y="75.5" class="yt">15.000</text><line x1="48" x2="994" y1="18.0" y2="18.0" class="gl"/><text x="42" y="22.0" class="yt">20.000</text><g class="hg"><rect x="48.0" y="18" width="39.4" height="214" class="hit"/><title>00:00–00:59 · Benjamín 5.380 · Judá 7.618 · total 12.998</title><path class="fill-benjamin" d="M51.0,232 V178.4 Q51.0,174.4 55.0,174.4 H62.7 Q66.7,174.4 66.7,178.4 V232 Z"/><path class="fill-juda" d="M69.7,232 V154.5 Q69.7,150.5 73.7,150.5 H81.4 Q85.4,150.5 85.4,154.5 V232 Z"/></g><text x="67.7" y="250" class="xt">00h</text><g class="hg"><rect x="87.4" y="18" width="39.4" height="214" class="hit"/><title>01:00–01:59 · Benjamín 1.024 · Judá 3.212 · total 4.236</title><path class="fill-benjamin" d="M90.4,232 V225.0 Q90.4,221.0 94.4,221.0 H102.1 Q106.1,221.0 106.1,225.0 V232 Z"/><path class="fill-juda" d="M109.1,232 V201.6 Q109.1,197.6 113.1,197.6 H120.8 Q124.8,197.6 124.8,201.6 V232 Z"/></g><g class="hg"><rect x="126.8" y="18" width="39.4" height="214" class="hit"/><title>02:00–02:59 · Benjamín 800 · Judá 320 · total 1.120</title><path class="fill-benjamin" d="M129.8,232 V227.4 Q129.8,223.4 133.8,223.4 H141.5 Q145.5,223.4 145.5,227.4 V232 Z"/><path class="fill-juda" d="M148.5,232 V232.0 Q148.5,228.6 152.0,228.6 H160.8 Q164.2,228.6 164.2,232.0 V232 Z"/></g><text x="146.5" y="250" class="xt">02h</text><g class="hg"><rect x="166.2" y="18" width="39.4" height="214" class="hit"/><title>03:00–03:59 · Benjamín 1 · Judá 105 · total 106</title><path class="fill-benjamin" d="M169.2,232 V232.0 Q169.2,230.0 171.2,230.0 H183.0 Q185.0,230.0 185.0,232.0 V232 Z"/><path class="fill-juda" d="M188.0,232 V232.0 Q188.0,230.0 190.0,230.0 H201.7 Q203.7,230.0 203.7,232.0 V232 Z"/></g><g class="hg"><rect x="205.7" y="18" width="39.4" height="214" class="hit"/><title>04:00–04:59 · Benjamín 64 · Judá 73 · total 137</title><path class="fill-benjamin" d="M208.7,232 V232.0 Q208.7,230.0 210.7,230.0 H222.4 Q224.4,230.0 224.4,232.0 V232 Z"/><path class="fill-juda" d="M227.4,232 V232.0 Q227.4,230.0 229.4,230.0 H241.1 Q243.1,230.0 243.1,232.0 V232 Z"/></g><text x="225.4" y="250" class="xt">04h</text><g class="hg"><rect x="245.1" y="18" width="39.4" height="214" class="hit"/><title>05:00–05:59 · Benjamín 38 · Judá 64 · total 102</title><path class="fill-benjamin" d="M248.1,232 V232.0 Q248.1,230.0 250.1,230.0 H261.8 Q263.8,230.0 263.8,232.0 V232 Z"/><path class="fill-juda" d="M266.8,232 V232.0 Q266.8,230.0 268.8,230.0 H280.5 Q282.5,230.0 282.5,232.0 V232 Z"/></g><g class="hg"><rect x="284.5" y="18" width="39.4" height="214" class="hit"/><title>06:00–06:59 · Benjamín 261 · Judá 375 · total 636</title><path class="fill-benjamin" d="M287.5,232 V232.0 Q287.5,229.2 290.3,229.2 H300.4 Q303.2,229.2 303.2,232.0 V232 Z"/><path class="fill-juda" d="M306.2,232 V232.0 Q306.2,228.0 310.2,228.0 H317.9 Q321.9,228.0 321.9,232.0 V232 Z"/></g><text x="304.2" y="250" class="xt">06h</text><g class="hg"><rect x="323.9" y="18" width="39.4" height="214" class="hit"/><title>07:00–07:59 · Benjamín 630 · Judá 251 · total 881</title><path class="fill-benjamin" d="M326.9,232 V229.3 Q326.9,225.3 330.9,225.3 H338.6 Q342.6,225.3 342.6,229.3 V232 Z"/><path class="fill-juda" d="M345.6,232 V232.0 Q345.6,229.3 348.3,229.3 H358.6 Q361.3,229.3 361.3,232.0 V232 Z"/></g><g class="hg"><rect x="363.3" y="18" width="39.4" height="214" class="hit"/><title>08:00–08:59 · Benjamín 1.087 · Judá 422 · total 1.509</title><path class="fill-benjamin" d="M366.3,232 V224.4 Q366.3,220.4 370.3,220.4 H378.0 Q382.0,220.4 382.0,224.4 V232 Z"/><path class="fill-juda" d="M385.0,232 V231.5 Q385.0,227.5 389.0,227.5 H396.7 Q400.7,227.5 400.7,231.5 V232 Z"/></g><text x="383.0" y="250" class="xt">08h</text><g class="hg"><rect x="402.8" y="18" width="39.4" height="214" class="hit"/><title>09:00–09:59 · Benjamín 6.506 · Judá 1.449 · total 7.955</title><path class="fill-benjamin" d="M405.8,232 V166.4 Q405.8,162.4 409.8,162.4 H417.5 Q421.5,162.4 421.5,166.4 V232 Z"/><path class="fill-juda" d="M424.5,232 V220.5 Q424.5,216.5 428.5,216.5 H436.2 Q440.2,216.5 440.2,220.5 V232 Z"/></g><g class="hg"><rect x="442.2" y="18" width="39.4" height="214" class="hit"/><title>10:00–10:59 · Benjamín 2.973 · Judá 4.229 · total 7.202</title><path class="fill-benjamin" d="M445.2,232 V204.2 Q445.2,200.2 449.2,200.2 H456.9 Q460.9,200.2 460.9,204.2 V232 Z"/><path class="fill-juda" d="M463.9,232 V190.7 Q463.9,186.7 467.9,186.7 H475.6 Q479.6,186.7 479.6,190.7 V232 Z"/></g><text x="461.9" y="250" class="xt">10h</text><g class="hg"><rect x="481.6" y="18" width="39.4" height="214" class="hit"/><title>11:00–11:59 · Benjamín 1.057 · Judá 3.145 · total 4.202</title><path class="fill-benjamin" d="M484.6,232 V224.7 Q484.6,220.7 488.6,220.7 H496.3 Q500.3,220.7 500.3,224.7 V232 Z"/><path class="fill-juda" d="M503.3,232 V202.3 Q503.3,198.3 507.3,198.3 H515.0 Q519.0,198.3 519.0,202.3 V232 Z"/></g><g class="hg"><rect x="521.0" y="18" width="39.4" height="214" class="hit"/><title>12:00–12:59 · Benjamín 2.077 · Judá 2.338 · total 4.415</title><path class="fill-benjamin" d="M524.0,232 V213.8 Q524.0,209.8 528.0,209.8 H535.7 Q539.7,209.8 539.7,213.8 V232 Z"/><path class="fill-juda" d="M542.7,232 V211.0 Q542.7,207.0 546.7,207.0 H554.4 Q558.4,207.0 558.4,211.0 V232 Z"/></g><text x="540.7" y="250" class="xt">12h</text><g class="hg"><rect x="560.4" y="18" width="39.4" height="214" class="hit"/><title>13:00–13:59 · Benjamín 5.168 · Judá 4.528 · total 9.696</title><path class="fill-benjamin" d="M563.4,232 V180.7 Q563.4,176.7 567.4,176.7 H575.1 Q579.1,176.7 579.1,180.7 V232 Z"/><path class="fill-juda" d="M582.1,232 V187.6 Q582.1,183.6 586.1,183.6 H593.8 Q597.8,183.6 597.8,187.6 V232 Z"/></g><g class="hg"><rect x="599.8" y="18" width="39.4" height="214" class="hit"/><title>14:00–14:59 · Benjamín 1.547 · Judá 0 · total 1.547</title><path class="fill-benjamin" d="M602.8,232 V219.4 Q602.8,215.4 606.8,215.4 H614.5 Q618.5,215.4 618.5,219.4 V232 Z"/></g><text x="619.5" y="250" class="xt">14h</text><g class="hg"><rect x="639.2" y="18" width="39.4" height="214" class="hit"/><title>15:00–15:59 · Benjamín 1.876 · Judá 0 · total 1.876</title><path class="fill-benjamin" d="M642.2,232 V215.9 Q642.2,211.9 646.2,211.9 H654.0 Q658.0,211.9 658.0,215.9 V232 Z"/></g><g class="hg"><rect x="678.7" y="18" width="39.4" height="214" class="hit"/><title>16:00–16:59 · Benjamín 1.179 · Judá 0 · total 1.179</title><path class="fill-benjamin" d="M681.7,232 V223.4 Q681.7,219.4 685.7,219.4 H693.4 Q697.4,219.4 697.4,223.4 V232 Z"/></g><text x="698.4" y="250" class="xt">16h</text><g class="hg"><rect x="718.1" y="18" width="39.4" height="214" class="hit"/><title>17:00–17:59 · Benjamín 447 · Judá 17 · total 464</title><path class="fill-benjamin" d="M721.1,232 V231.2 Q721.1,227.2 725.1,227.2 H732.8 Q736.8,227.2 736.8,231.2 V232 Z"/><path class="fill-juda" d="M739.8,232 V232.0 Q739.8,230.0 741.8,230.0 H753.5 Q755.5,230.0 755.5,232.0 V232 Z"/></g><g class="hg"><rect x="757.5" y="18" width="39.4" height="214" class="hit"/><title>18:00–18:59 · Benjamín 555 · Judá 0 · total 555</title><path class="fill-benjamin" d="M760.5,232 V230.1 Q760.5,226.1 764.5,226.1 H772.2 Q776.2,226.1 776.2,230.1 V232 Z"/></g><text x="777.2" y="250" class="xt">18h</text><g class="hg"><rect x="796.9" y="18" width="39.4" height="214" class="hit"/><title>19:00–19:59 · Benjamín 242 · Judá 38 · total 280</title><path class="fill-benjamin" d="M799.9,232 V232.0 Q799.9,229.4 802.5,229.4 H813.0 Q815.6,229.4 815.6,232.0 V232 Z"/><path class="fill-juda" d="M818.6,232 V232.0 Q818.6,230.0 820.6,230.0 H832.3 Q834.3,230.0 834.3,232.0 V232 Z"/></g><g class="hg"><rect x="836.3" y="18" width="39.4" height="214" class="hit"/><title>20:00–20:59 · Benjamín 1.182 · Judá 15 · total 1.197</title><path class="fill-benjamin" d="M839.3,232 V223.4 Q839.3,219.4 843.3,219.4 H851.0 Q855.0,219.4 855.0,223.4 V232 Z"/><path class="fill-juda" d="M858.0,232 V232.0 Q858.0,230.0 860.0,230.0 H871.8 Q873.8,230.0 873.8,232.0 V232 Z"/></g><text x="856.0" y="250" class="xt">20h</text><g class="hg"><rect x="875.8" y="18" width="39.4" height="214" class="hit"/><title>21:00–21:59 · Benjamín 2.470 · Judá 1 · total 2.471</title><path class="fill-benjamin" d="M878.8,232 V209.6 Q878.8,205.6 882.8,205.6 H890.5 Q894.5,205.6 894.5,209.6 V232 Z"/><path class="fill-juda" d="M897.5,232 V232.0 Q897.5,230.0 899.5,230.0 H911.2 Q913.2,230.0 913.2,232.0 V232 Z"/></g><g class="hg"><rect x="915.2" y="18" width="39.4" height="214" class="hit"/><title>22:00–22:59 · Benjamín 12.000 · Judá 3 · total 12.003</title><path class="fill-benjamin" d="M918.2,232 V107.6 Q918.2,103.6 922.2,103.6 H929.9 Q933.9,103.6 933.9,107.6 V232 Z"/><path class="fill-juda" d="M936.9,232 V232.0 Q936.9,230.0 938.9,230.0 H950.6 Q952.6,230.0 952.6,232.0 V232 Z"/></g><text x="934.9" y="250" class="xt">22h</text><g class="hg"><rect x="954.6" y="18" width="39.4" height="214" class="hit"/><title>23:00–23:59 · Benjamín 13.932 · Judá 2.026 · total 15.958</title><path class="fill-benjamin" d="M957.6,232 V86.9 Q957.6,82.9 961.6,82.9 H969.3 Q973.3,82.9 973.3,86.9 V232 Z"/><path class="fill-juda" d="M976.3,232 V214.3 Q976.3,210.3 980.3,210.3 H988.0 Q992.0,210.3 992.0,214.3 V232 Z"/></g></svg>
+  <details><summary class="muted">Ver tabla por hora</summary>
+  <div class="tablewrap"><table><thead><tr><th>Hora</th><th class="r">Benjamín</th><th class="r">Judá</th><th class="r">Total</th><th class="r">% del total</th></tr></thead>
+  <tbody><tr><td>00:00</td><td class='r'>5.380</td><td class='r'>7.618</td><td class='r'>12.998</td><td class='r'>14,0%</td></tr><tr><td>01:00</td><td class='r'>1.024</td><td class='r'>3.212</td><td class='r'>4.236</td><td class='r'>4,6%</td></tr><tr><td>02:00</td><td class='r'>800</td><td class='r'>320</td><td class='r'>1.120</td><td class='r'>1,2%</td></tr><tr><td>03:00</td><td class='r'>1</td><td class='r'>105</td><td class='r'>106</td><td class='r'>0,1%</td></tr><tr><td>04:00</td><td class='r'>64</td><td class='r'>73</td><td class='r'>137</td><td class='r'>0,1%</td></tr><tr><td>05:00</td><td class='r'>38</td><td class='r'>64</td><td class='r'>102</td><td class='r'>0,1%</td></tr><tr><td>06:00</td><td class='r'>261</td><td class='r'>375</td><td class='r'>636</td><td class='r'>0,7%</td></tr><tr><td>07:00</td><td class='r'>630</td><td class='r'>251</td><td class='r'>881</td><td class='r'>1,0%</td></tr><tr><td>08:00</td><td class='r'>1.087</td><td class='r'>422</td><td class='r'>1.509</td><td class='r'>1,6%</td></tr><tr><td>09:00</td><td class='r'>6.506</td><td class='r'>1.449</td><td class='r'>7.955</td><td class='r'>8,6%</td></tr><tr><td>10:00</td><td class='r'>2.973</td><td class='r'>4.229</td><td class='r'>7.202</td><td class='r'>7,8%</td></tr><tr><td>11:00</td><td class='r'>1.057</td><td class='r'>3.145</td><td class='r'>4.202</td><td class='r'>4,5%</td></tr><tr><td>12:00</td><td class='r'>2.077</td><td class='r'>2.338</td><td class='r'>4.415</td><td class='r'>4,8%</td></tr><tr><td>13:00</td><td class='r'>5.168</td><td class='r'>4.528</td><td class='r'>9.696</td><td class='r'>10,5%</td></tr><tr><td>14:00</td><td class='r'>1.547</td><td class='r'>0</td><td class='r'>1.547</td><td class='r'>1,7%</td></tr><tr><td>15:00</td><td class='r'>1.876</td><td class='r'>0</td><td class='r'>1.876</td><td class='r'>2,0%</td></tr><tr><td>16:00</td><td class='r'>1.179</td><td class='r'>0</td><td class='r'>1.179</td><td class='r'>1,3%</td></tr><tr><td>17:00</td><td class='r'>447</td><td class='r'>17</td><td class='r'>464</td><td class='r'>0,5%</td></tr><tr><td>18:00</td><td class='r'>555</td><td class='r'>0</td><td class='r'>555</td><td class='r'>0,6%</td></tr><tr><td>19:00</td><td class='r'>242</td><td class='r'>38</td><td class='r'>280</td><td class='r'>0,3%</td></tr><tr><td>20:00</td><td class='r'>1.182</td><td class='r'>15</td><td class='r'>1.197</td><td class='r'>1,3%</td></tr><tr><td>21:00</td><td class='r'>2.470</td><td class='r'>1</td><td class='r'>2.471</td><td class='r'>2,7%</td></tr><tr><td>22:00</td><td class='r'>12.000</td><td class='r'>3</td><td class='r'>12.003</td><td class='r'>12,9%</td></tr><tr><td>23:00</td><td class='r'>13.932</td><td class='r'>2.026</td><td class='r'>15.958</td><td class='r'>17,2%</td></tr></tbody></table></div></details>
+  <div class="muted" style="font-size:12px;margin-top:6px">Solo cuenta los comentarios visibles que Instagram entrega (la parte que esconde como spam no tiene hora conocida).</div>
+</section>
 
 <section class="card">
   <h3>Quiénes más comentan (top 20, ambas tribus)</h3>
   <div class="legend"><span><span class="sw sw-benjamin"></span>Benjamín</span><span><span class="sw sw-juda"></span>Judá</span>
   <span>Pasa el mouse sobre una fila para ver el perfil; clic en el nombre abre Instagram</span></div>
   
-        <div class="row" title="influenciapentecostal_lf · 3.116 comentarios · 440 seguidores, 197 seguidos, 42 posts">
+        <div class="row" title="influenciapentecostal_lf · 3.176 comentarios · 440 seguidores, 197 seguidos, 42 posts">
           <a class="user" href="https://www.instagram.com/influenciapentecostal_lf/" target="_blank">influenciapentecostal_lf</a>
           <div class="hbar"><div class="hfill fill-benjamin" style="width:100.0%"></div></div>
-          <span class="num">3.116</span>
+          <span class="num">3.176</span>
           <span class="tag">Benjamín</span>
           <span class="badge badge-real">✓ Real</span>
         </div>
-        <div class="row" title="pablo_rios719 · 2.963 comentarios · 607 seguidores, 810 seguidos, 12 posts">
+        <div class="row" title="pablo_rios719 · 3.033 comentarios · 607 seguidores, 810 seguidos, 12 posts">
           <a class="user" href="https://www.instagram.com/pablo_rios719/" target="_blank">pablo_rios719</a>
-          <div class="hbar"><div class="hfill fill-benjamin" style="width:95.1%"></div></div>
-          <span class="num">2.963</span>
+          <div class="hbar"><div class="hfill fill-benjamin" style="width:95.5%"></div></div>
+          <span class="num">3.033</span>
           <span class="tag">Benjamín</span>
           <span class="badge badge-real">✓ Real</span>
         </div>
-        <div class="row" title="bacaobutaca · 2.939 comentarios · 5 seguidores, 7 seguidos, 36 posts">
+        <div class="row" title="bacaobutaca · 3.001 comentarios · 5 seguidores, 7 seguidos, 36 posts">
           <a class="user" href="https://www.instagram.com/bacaobutaca/" target="_blank">bacaobutaca</a>
-          <div class="hbar"><div class="hfill fill-benjamin" style="width:94.3%"></div></div>
-          <span class="num">2.939</span>
+          <div class="hbar"><div class="hfill fill-benjamin" style="width:94.5%"></div></div>
+          <span class="num">3.001</span>
           <span class="tag">Benjamín</span>
           <span class="badge badge-sosp">◐ Sospechosa</span>
         </div>
-        <div class="row" title="belenri0s · 2.895 comentarios · 1270 seguidores, 1229 seguidos, 24 posts">
+        <div class="row" title="belenri0s · 2.933 comentarios · 1270 seguidores, 1229 seguidos, 24 posts">
           <a class="user" href="https://www.instagram.com/belenri0s/" target="_blank">belenri0s</a>
-          <div class="hbar"><div class="hfill fill-benjamin" style="width:92.9%"></div></div>
-          <span class="num">2.895</span>
+          <div class="hbar"><div class="hfill fill-benjamin" style="width:92.3%"></div></div>
+          <span class="num">2.933</span>
           <span class="tag">Benjamín</span>
           <span class="badge badge-real">✓ Real</span>
         </div>
-        <div class="row" title="ipulaflorida · 1.973 comentarios · 4049 seguidores, 234 seguidos, 513 posts">
+        <div class="row" title="ipulaflorida · 2.035 comentarios · 4049 seguidores, 234 seguidos, 513 posts">
           <a class="user" href="https://www.instagram.com/ipulaflorida/" target="_blank">ipulaflorida</a>
-          <div class="hbar"><div class="hfill fill-benjamin" style="width:63.3%"></div></div>
-          <span class="num">1.973</span>
+          <div class="hbar"><div class="hfill fill-benjamin" style="width:64.1%"></div></div>
+          <span class="num">2.035</span>
           <span class="tag">Benjamín</span>
           <span class="badge badge-real">✓ Real</span>
         </div>
-        <div class="row" title="pablo_rios_v · 1.913 comentarios · 406 seguidores, 288 seguidos, 55 posts">
+        <div class="row" title="pablo_rios_v · 1.975 comentarios · 406 seguidores, 288 seguidos, 55 posts">
           <a class="user" href="https://www.instagram.com/pablo_rios_v/" target="_blank">pablo_rios_v</a>
-          <div class="hbar"><div class="hfill fill-benjamin" style="width:61.4%"></div></div>
-          <span class="num">1.913</span>
+          <div class="hbar"><div class="hfill fill-benjamin" style="width:62.2%"></div></div>
+          <span class="num">1.975</span>
           <span class="tag">Benjamín</span>
           <span class="badge badge-real">✓ Real</span>
         </div>
         <div class="row" title="sairsoto20 · 1.635 comentarios · 530 seguidores, 707 seguidos, 24 posts">
           <a class="user" href="https://www.instagram.com/sairsoto20/" target="_blank">sairsoto20</a>
-          <div class="hbar"><div class="hfill fill-benjamin" style="width:52.5%"></div></div>
+          <div class="hbar"><div class="hfill fill-benjamin" style="width:51.5%"></div></div>
           <span class="num">1.635</span>
           <span class="tag">Benjamín</span>
           <span class="badge badge-real">✓ Real</span>
         </div>
-        <div class="row" title="jp_chil3 · 1.463 comentarios · 153 seguidores, 194 seguidos, 1 posts">
+        <div class="row" title="jp_chil3 · 1.499 comentarios · 153 seguidores, 194 seguidos, 1 posts">
           <a class="user" href="https://www.instagram.com/jp_chil3/" target="_blank">jp_chil3</a>
-          <div class="hbar"><div class="hfill fill-benjamin" style="width:47.0%"></div></div>
-          <span class="num">1.463</span>
+          <div class="hbar"><div class="hfill fill-benjamin" style="width:47.2%"></div></div>
+          <span class="num">1.499</span>
+          <span class="tag">Benjamín</span>
+          <span class="badge badge-real">✓ Real</span>
+        </div>
+        <div class="row" title="rosssi.zabala · 1.458 comentarios · 1487 seguidores, 1695 seguidos, 18 posts">
+          <a class="user" href="https://www.instagram.com/rosssi.zabala/" target="_blank">rosssi.zabala</a>
+          <div class="hbar"><div class="hfill fill-benjamin" style="width:45.9%"></div></div>
+          <span class="num">1.458</span>
           <span class="tag">Benjamín</span>
           <span class="badge badge-real">✓ Real</span>
         </div>
         <div class="row" title="atheessil · 1.452 comentarios · 551 seguidores, 829 seguidos, 85 posts">
           <a class="user" href="https://www.instagram.com/atheessil/" target="_blank">atheessil</a>
-          <div class="hbar"><div class="hfill fill-benjamin" style="width:46.6%"></div></div>
+          <div class="hbar"><div class="hfill fill-benjamin" style="width:45.7%"></div></div>
           <span class="num">1.452</span>
-          <span class="tag">Benjamín</span>
-          <span class="badge badge-real">✓ Real</span>
-        </div>
-        <div class="row" title="rosssi.zabala · 1.388 comentarios · 1487 seguidores, 1695 seguidos, 18 posts">
-          <a class="user" href="https://www.instagram.com/rosssi.zabala/" target="_blank">rosssi.zabala</a>
-          <div class="hbar"><div class="hfill fill-benjamin" style="width:44.5%"></div></div>
-          <span class="num">1.388</span>
           <span class="tag">Benjamín</span>
           <span class="badge badge-real">✓ Real</span>
         </div>
         <div class="row" title="crew_sanchezescobar · 1.384 comentarios · 1 seguidores, 3 seguidos, 320 posts">
           <a class="user" href="https://www.instagram.com/crew_sanchezescobar/" target="_blank">crew_sanchezescobar</a>
-          <div class="hbar"><div class="hfill fill-benjamin" style="width:44.4%"></div></div>
+          <div class="hbar"><div class="hfill fill-benjamin" style="width:43.6%"></div></div>
           <span class="num">1.384</span>
           <span class="tag">Benjamín</span>
           <span class="badge badge-sosp">◐ Sospechosa</span>
         </div>
         <div class="row" title="cocu_martita · 1.358 comentarios · 945 seguidores, 2327 seguidos, 18 posts">
           <a class="user" href="https://www.instagram.com/cocu_martita/" target="_blank">cocu_martita</a>
-          <div class="hbar"><div class="hfill fill-juda" style="width:43.6%"></div></div>
+          <div class="hbar"><div class="hfill fill-juda" style="width:42.8%"></div></div>
           <span class="num">1.358</span>
           <span class="tag">Judá</span>
           <span class="badge badge-real">✓ Real</span>
         </div>
         <div class="row" title="sopacitou · 1.256 comentarios · 124 seguidores, 236 seguidos, 0 posts">
           <a class="user" href="https://www.instagram.com/sopacitou/" target="_blank">sopacitou</a>
-          <div class="hbar"><div class="hfill fill-juda" style="width:40.3%"></div></div>
+          <div class="hbar"><div class="hfill fill-juda" style="width:39.5%"></div></div>
           <span class="num">1.256</span>
           <span class="tag">Judá</span>
           <span class="badge badge-real">✓ Real</span>
         </div>
         <div class="row" title="generacionlpda · 1.223 comentarios · 7 seguidores, 10 seguidos, 2 posts">
           <a class="user" href="https://www.instagram.com/generacionlpda/" target="_blank">generacionlpda</a>
-          <div class="hbar"><div class="hfill fill-benjamin" style="width:39.2%"></div></div>
+          <div class="hbar"><div class="hfill fill-benjamin" style="width:38.5%"></div></div>
           <span class="num">1.223</span>
           <span class="tag">Benjamín</span>
           <span class="badge badge-real">✓ Real</span>
         </div>
-        <div class="row" title="ipuantofagasta · 1.173 comentarios · 143 seguidores, 48 seguidos, 111 posts">
+        <div class="row" title="ipuantofagasta · 1.177 comentarios · 143 seguidores, 48 seguidos, 111 posts">
           <a class="user" href="https://www.instagram.com/ipuantofagasta/" target="_blank">ipuantofagasta</a>
-          <div class="hbar"><div class="hfill fill-benjamin" style="width:37.6%"></div></div>
-          <span class="num">1.173</span>
+          <div class="hbar"><div class="hfill fill-benjamin" style="width:37.1%"></div></div>
+          <span class="num">1.177</span>
+          <span class="tag">Benjamín</span>
+          <span class="badge badge-real">✓ Real</span>
+        </div>
+        <div class="row" title="kenipg · 1.170 comentarios · 933 seguidores, 468 seguidos, 187 posts">
+          <a class="user" href="https://www.instagram.com/kenipg/" target="_blank">kenipg</a>
+          <div class="hbar"><div class="hfill fill-benjamin" style="width:36.8%"></div></div>
+          <span class="num">1.170</span>
           <span class="tag">Benjamín</span>
           <span class="badge badge-real">✓ Real</span>
         </div>
         <div class="row" title="isabel10589 · 1.170 comentarios · confirmada como real">
           <a class="user" href="https://www.instagram.com/isabel10589/" target="_blank">isabel10589</a>
-          <div class="hbar"><div class="hfill fill-benjamin" style="width:37.5%"></div></div>
+          <div class="hbar"><div class="hfill fill-benjamin" style="width:36.8%"></div></div>
           <span class="num">1.170</span>
           <span class="tag">Benjamín</span>
           <span class="badge badge-real">✓ Real</span>
         </div>
         <div class="row" title="_looree.vs_ · 1.143 comentarios · 681 seguidores, 913 seguidos, 21 posts">
           <a class="user" href="https://www.instagram.com/_looree.vs_/" target="_blank">_looree.vs_</a>
-          <div class="hbar"><div class="hfill fill-benjamin" style="width:36.7%"></div></div>
+          <div class="hbar"><div class="hfill fill-benjamin" style="width:36.0%"></div></div>
           <span class="num">1.143</span>
           <span class="tag">Benjamín</span>
           <span class="badge badge-real">✓ Real</span>
         </div>
         <div class="row" title="d.rojas.m · 1.121 comentarios · 236 seguidores, 270 seguidos, 36 posts">
           <a class="user" href="https://www.instagram.com/d.rojas.m/" target="_blank">d.rojas.m</a>
-          <div class="hbar"><div class="hfill fill-benjamin" style="width:36.0%"></div></div>
+          <div class="hbar"><div class="hfill fill-benjamin" style="width:35.3%"></div></div>
           <span class="num">1.121</span>
-          <span class="tag">Benjamín</span>
-          <span class="badge badge-real">✓ Real</span>
-        </div>
-        <div class="row" title="kenipg · 1.109 comentarios · 933 seguidores, 468 seguidos, 187 posts">
-          <a class="user" href="https://www.instagram.com/kenipg/" target="_blank">kenipg</a>
-          <div class="hbar"><div class="hfill fill-benjamin" style="width:35.6%"></div></div>
-          <span class="num">1.109</span>
           <span class="tag">Benjamín</span>
           <span class="badge badge-real">✓ Real</span>
         </div>
         <div class="row" title="yali_eska · 1.060 comentarios · 777 seguidores, 968 seguidos, 95 posts">
           <a class="user" href="https://www.instagram.com/yali_eska/" target="_blank">yali_eska</a>
-          <div class="hbar"><div class="hfill fill-juda" style="width:34.0%"></div></div>
+          <div class="hbar"><div class="hfill fill-juda" style="width:33.4%"></div></div>
           <span class="num">1.060</span>
           <span class="tag">Judá</span>
           <span class="badge badge-real">✓ Real</span>
@@ -226,13 +245,13 @@ footer { color:var(--ink2); font-size:12px; margin-top:8px }
 <section class="card">
   <h3>Cuentas falsas y sospechosas</h3>
   <div class="muted" style="margin-bottom:10px">Falsa = la cuenta ya no existe, o tiene menos de 10 seguidores, menos de 10 seguidos y 0 posts.
-  Sospechosa = cumple 2 de esos 3. Perfiles revisados: 386 de 386.</div>
+  Sospechosa = cumple 2 de esos 3. Perfiles revisados: 386 de 388.</div>
   <div style="margin-bottom:10px"><b>17</b> cuentas falsas
   (<span class="sw sw-juda"></span>11 Judá ·
   <span class="sw sw-benjamin"></span>6 Benjamín)
   y <b>11</b> sospechosas</div>
   <div class="tablewrap"><table><thead><tr><th>#</th><th>Usuario</th><th>Tribu</th><th class="r">Comentarios</th><th class="r">Seguidores</th><th class="r">Seguidos</th><th class="r">Posts</th><th>Veredicto</th></tr></thead>
-  <tbody id="tabla-falsas"><tr data-i='0'><td class='muted'>1</td><td><a href='https://www.instagram.com/siempre_benja_tribu/' target='_blank'>siempre_benja_tribu</a></td><td><span class='sw sw-benjamin'></span>Benjamín</td><td class='r'>1.053</td><td class='r'>0</td><td class='r'>2</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='1'><td class='muted'>2</td><td><a href='https://www.instagram.com/wolf.6500871/' target='_blank'>wolf.6500871</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>627</td><td class='r'>0</td><td class='r'>0</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='2'><td class='muted'>3</td><td><a href='https://www.instagram.com/rabbit.50851398/' target='_blank'>rabbit.50851398</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>573</td><td class='r'>0</td><td class='r'>0</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='3'><td class='muted'>4</td><td><a href='https://www.instagram.com/rhino.5588362/' target='_blank'>rhino.5588362</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>559</td><td class='r'>0</td><td class='r'>0</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='4'><td class='muted'>5</td><td><a href='https://www.instagram.com/ma.ite.f/' target='_blank'>ma.ite.f</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>421</td><td class='r'>2</td><td class='r'>4</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='5'><td class='muted'>6</td><td><a href='https://www.instagram.com/maite7fer.o/' target='_blank'>maite7fer.o</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>417</td><td class='r'>1</td><td class='r'>2</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='6'><td class='muted'>7</td><td><a href='https://www.instagram.com/hamster.8857474/' target='_blank'>hamster.8857474</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>390</td><td class='r'>0</td><td class='r'>0</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='7'><td class='muted'>8</td><td><a href='https://www.instagram.com/maiteortizc/' target='_blank'>maiteortizc</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>379</td><td class='r'>0</td><td class='r'>2</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='8'><td class='muted'>9</td><td><a href='https://www.instagram.com/mai.27.ortiz/' target='_blank'>mai.27.ortiz</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>350</td><td class='r'>1</td><td class='r'>4</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='9'><td class='muted'>10</td><td><a href='https://www.instagram.com/maite.02ortiz/' target='_blank'>maite.02ortiz</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>338</td><td class='r'>0</td><td class='r'>2</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='10'><td class='muted'>11</td><td><a href='https://www.instagram.com/m.a.i.t.e.ortiz/' target='_blank'>m.a.i.t.e.ortiz</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>328</td><td class='r'>0</td><td class='r'>2</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='11'><td class='muted'>12</td><td><a href='https://www.instagram.com/mai.tecarcamo/' target='_blank'>mai.tecarcamo</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>321</td><td class='r'>0</td><td class='r'>2</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='12'><td class='muted'>13</td><td><a href='https://www.instagram.com/kornar123739/' target='_blank'>kornar123739</a></td><td><span class='sw sw-benjamin'></span>Benjamín</td><td class='r'>251</td><td class='r'>3</td><td class='r'>5</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='13'><td class='muted'>14</td><td><a href='https://www.instagram.com/ventasmercadolibre2/' target='_blank'>ventasmercadolibre2</a></td><td><span class='sw sw-benjamin'></span>Benjamín</td><td class='r'>84</td><td class='r'>1</td><td class='r'>1</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='14'><td class='muted'>15</td><td><a href='https://www.instagram.com/hawk.5754756/' target='_blank'>hawk.5754756</a></td><td><span class='sw sw-benjamin'></span>Benjamín</td><td class='r'>24</td><td class='r'>0</td><td class='r'>0</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='15'><td class='muted'>16</td><td><a href='https://www.instagram.com/dferentes/' target='_blank'>dferentes</a></td><td><span class='sw sw-benjamin'></span>Benjamín</td><td class='r'>22</td><td class='r'>0</td><td class='r'>1</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='16'><td class='muted'>17</td><td><a href='https://www.instagram.com/vianchaaudelina/' target='_blank'>vianchaaudelina</a></td><td><span class='sw sw-benjamin'></span>Benjamín</td><td class='r'>5</td><td class='r'>7</td><td class='r'>5</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='17'><td class='muted'>18</td><td><a href='https://www.instagram.com/bacaobutaca/' target='_blank'>bacaobutaca</a></td><td><span class='sw sw-benjamin'></span>Benjamín</td><td class='r'>2.939</td><td class='r'>5</td><td class='r'>7</td><td class='r'>36</td><td><span class='badge badge-sosp'>◐ Sospechosa</span></td></tr><tr data-i='18'><td class='muted'>19</td><td><a href='https://www.instagram.com/crew_sanchezescobar/' target='_blank'>crew_sanchezescobar</a></td><td><span class='sw sw-benjamin'></span>Benjamín</td><td class='r'>1.384</td><td class='r'>1</td><td class='r'>3</td><td class='r'>320</td><td><span class='badge badge-sosp'>◐ Sospechosa</span></td></tr><tr data-i='19'><td class='muted'>20</td><td><a href='https://www.instagram.com/mario_lumbreras_1122/' target='_blank'>mario_lumbreras_1122</a></td><td><span class='sw sw-benjamin'></span>Benjamín</td><td class='r'>540</td><td class='r'>3</td><td class='r'>4</td><td class='r'>1</td><td><span class='badge badge-sosp'>◐ Sospechosa</span></td></tr><tr data-i='20'><td class='muted'>21</td><td><a href='https://www.instagram.com/ma.iteortiz/' target='_blank'>ma.iteortiz</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>321</td><td class='r'>2</td><td class='r'>10</td><td class='r'>0</td><td><span class='badge badge-sosp'>◐ Sospechosa</span></td></tr><tr data-i='21'><td class='muted'>22</td><td><a href='https://www.instagram.com/noufilter/' target='_blank'>noufilter</a></td><td><span class='sw sw-benjamin'></span>Benjamín</td><td class='r'>276</td><td class='r'>1</td><td class='r'>1</td><td class='r'>1</td><td><span class='badge badge-sosp'>◐ Sospechosa</span></td></tr><tr data-i='22'><td class='muted'>23</td><td><a href='https://www.instagram.com/rosita.mansilla.583/' target='_blank'>rosita.mansilla.583</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>230</td><td class='r'>12</td><td class='r'>7</td><td class='r'>0</td><td><span class='badge badge-sosp'>◐ Sospechosa</span></td></tr><tr data-i='23'><td class='muted'>24</td><td><a href='https://www.instagram.com/whoisrrrrc/' target='_blank'>whoisrrrrc</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>30</td><td class='r'>1</td><td class='r'>39</td><td class='r'>0</td><td><span class='badge badge-sosp'>◐ Sospechosa</span></td></tr><tr data-i='24'><td class='muted'>25</td><td><a href='https://www.instagram.com/s_d_g_2011/' target='_blank'>s_d_g_2011</a></td><td><span class='sw sw-benjamin'></span>Benjamín</td><td class='r'>15</td><td class='r'>0</td><td class='r'>3</td><td class='r'>1</td><td><span class='badge badge-sosp'>◐ Sospechosa</span></td></tr><tr data-i='25'><td class='muted'>26</td><td><a href='https://www.instagram.com/jonathan.v.m.2026/' target='_blank'>jonathan.v.m.2026</a></td><td><span class='sw sw-benjamin'></span>Benjamín</td><td class='r'>6</td><td class='r'>9</td><td class='r'>13</td><td class='r'>0</td><td><span class='badge badge-sosp'>◐ Sospechosa</span></td></tr><tr data-i='26'><td class='muted'>27</td><td><a href='https://www.instagram.com/elantonyparra/' target='_blank'>elantonyparra</a></td><td><span class='sw sw-benjamin'></span>Benjamín</td><td class='r'>1</td><td class='r'>9</td><td class='r'>48</td><td class='r'>0</td><td><span class='badge badge-sosp'>◐ Sospechosa</span></td></tr><tr data-i='27'><td class='muted'>28</td><td><a href='https://www.instagram.com/juanmendoza7969/' target='_blank'>juanmendoza7969</a></td><td><span class='sw sw-benjamin'></span>Benjamín</td><td class='r'>1</td><td class='r'>4</td><td class='r'>12</td><td class='r'>0</td><td><span class='badge badge-sosp'>◐ Sospechosa</span></td></tr></tbody></table></div>
+  <tbody id="tabla-falsas"><tr data-i='0'><td class='muted'>1</td><td><a href='https://www.instagram.com/siempre_benja_tribu/' target='_blank'>siempre_benja_tribu</a></td><td><span class='sw sw-benjamin'></span>Benjamín</td><td class='r'>1.053</td><td class='r'>0</td><td class='r'>2</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='1'><td class='muted'>2</td><td><a href='https://www.instagram.com/wolf.6500871/' target='_blank'>wolf.6500871</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>627</td><td class='r'>0</td><td class='r'>0</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='2'><td class='muted'>3</td><td><a href='https://www.instagram.com/rabbit.50851398/' target='_blank'>rabbit.50851398</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>573</td><td class='r'>0</td><td class='r'>0</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='3'><td class='muted'>4</td><td><a href='https://www.instagram.com/rhino.5588362/' target='_blank'>rhino.5588362</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>559</td><td class='r'>0</td><td class='r'>0</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='4'><td class='muted'>5</td><td><a href='https://www.instagram.com/ma.ite.f/' target='_blank'>ma.ite.f</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>421</td><td class='r'>2</td><td class='r'>4</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='5'><td class='muted'>6</td><td><a href='https://www.instagram.com/maite7fer.o/' target='_blank'>maite7fer.o</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>417</td><td class='r'>1</td><td class='r'>2</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='6'><td class='muted'>7</td><td><a href='https://www.instagram.com/hamster.8857474/' target='_blank'>hamster.8857474</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>390</td><td class='r'>0</td><td class='r'>0</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='7'><td class='muted'>8</td><td><a href='https://www.instagram.com/maiteortizc/' target='_blank'>maiteortizc</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>379</td><td class='r'>0</td><td class='r'>2</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='8'><td class='muted'>9</td><td><a href='https://www.instagram.com/mai.27.ortiz/' target='_blank'>mai.27.ortiz</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>350</td><td class='r'>1</td><td class='r'>4</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='9'><td class='muted'>10</td><td><a href='https://www.instagram.com/maite.02ortiz/' target='_blank'>maite.02ortiz</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>338</td><td class='r'>0</td><td class='r'>2</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='10'><td class='muted'>11</td><td><a href='https://www.instagram.com/m.a.i.t.e.ortiz/' target='_blank'>m.a.i.t.e.ortiz</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>328</td><td class='r'>0</td><td class='r'>2</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='11'><td class='muted'>12</td><td><a href='https://www.instagram.com/mai.tecarcamo/' target='_blank'>mai.tecarcamo</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>321</td><td class='r'>0</td><td class='r'>2</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='12'><td class='muted'>13</td><td><a href='https://www.instagram.com/kornar123739/' target='_blank'>kornar123739</a></td><td><span class='sw sw-benjamin'></span>Benjamín</td><td class='r'>251</td><td class='r'>3</td><td class='r'>5</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='13'><td class='muted'>14</td><td><a href='https://www.instagram.com/ventasmercadolibre2/' target='_blank'>ventasmercadolibre2</a></td><td><span class='sw sw-benjamin'></span>Benjamín</td><td class='r'>84</td><td class='r'>1</td><td class='r'>1</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='14'><td class='muted'>15</td><td><a href='https://www.instagram.com/hawk.5754756/' target='_blank'>hawk.5754756</a></td><td><span class='sw sw-benjamin'></span>Benjamín</td><td class='r'>24</td><td class='r'>0</td><td class='r'>0</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='15'><td class='muted'>16</td><td><a href='https://www.instagram.com/dferentes/' target='_blank'>dferentes</a></td><td><span class='sw sw-benjamin'></span>Benjamín</td><td class='r'>22</td><td class='r'>0</td><td class='r'>1</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='16'><td class='muted'>17</td><td><a href='https://www.instagram.com/vianchaaudelina/' target='_blank'>vianchaaudelina</a></td><td><span class='sw sw-benjamin'></span>Benjamín</td><td class='r'>5</td><td class='r'>7</td><td class='r'>5</td><td class='r'>0</td><td><span class='badge badge-falsa'>⚠ Falsa</span></td></tr><tr data-i='17'><td class='muted'>18</td><td><a href='https://www.instagram.com/bacaobutaca/' target='_blank'>bacaobutaca</a></td><td><span class='sw sw-benjamin'></span>Benjamín</td><td class='r'>3.001</td><td class='r'>5</td><td class='r'>7</td><td class='r'>36</td><td><span class='badge badge-sosp'>◐ Sospechosa</span></td></tr><tr data-i='18'><td class='muted'>19</td><td><a href='https://www.instagram.com/crew_sanchezescobar/' target='_blank'>crew_sanchezescobar</a></td><td><span class='sw sw-benjamin'></span>Benjamín</td><td class='r'>1.384</td><td class='r'>1</td><td class='r'>3</td><td class='r'>320</td><td><span class='badge badge-sosp'>◐ Sospechosa</span></td></tr><tr data-i='19'><td class='muted'>20</td><td><a href='https://www.instagram.com/mario_lumbreras_1122/' target='_blank'>mario_lumbreras_1122</a></td><td><span class='sw sw-benjamin'></span>Benjamín</td><td class='r'>540</td><td class='r'>3</td><td class='r'>4</td><td class='r'>1</td><td><span class='badge badge-sosp'>◐ Sospechosa</span></td></tr><tr data-i='20'><td class='muted'>21</td><td><a href='https://www.instagram.com/ma.iteortiz/' target='_blank'>ma.iteortiz</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>321</td><td class='r'>2</td><td class='r'>10</td><td class='r'>0</td><td><span class='badge badge-sosp'>◐ Sospechosa</span></td></tr><tr data-i='21'><td class='muted'>22</td><td><a href='https://www.instagram.com/noufilter/' target='_blank'>noufilter</a></td><td><span class='sw sw-benjamin'></span>Benjamín</td><td class='r'>276</td><td class='r'>1</td><td class='r'>1</td><td class='r'>1</td><td><span class='badge badge-sosp'>◐ Sospechosa</span></td></tr><tr data-i='22'><td class='muted'>23</td><td><a href='https://www.instagram.com/rosita.mansilla.583/' target='_blank'>rosita.mansilla.583</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>230</td><td class='r'>12</td><td class='r'>7</td><td class='r'>0</td><td><span class='badge badge-sosp'>◐ Sospechosa</span></td></tr><tr data-i='23'><td class='muted'>24</td><td><a href='https://www.instagram.com/whoisrrrrc/' target='_blank'>whoisrrrrc</a></td><td><span class='sw sw-juda'></span>Judá</td><td class='r'>30</td><td class='r'>1</td><td class='r'>39</td><td class='r'>0</td><td><span class='badge badge-sosp'>◐ Sospechosa</span></td></tr><tr data-i='24'><td class='muted'>25</td><td><a href='https://www.instagram.com/s_d_g_2011/' target='_blank'>s_d_g_2011</a></td><td><span class='sw sw-benjamin'></span>Benjamín</td><td class='r'>15</td><td class='r'>0</td><td class='r'>3</td><td class='r'>1</td><td><span class='badge badge-sosp'>◐ Sospechosa</span></td></tr><tr data-i='25'><td class='muted'>26</td><td><a href='https://www.instagram.com/jonathan.v.m.2026/' target='_blank'>jonathan.v.m.2026</a></td><td><span class='sw sw-benjamin'></span>Benjamín</td><td class='r'>6</td><td class='r'>9</td><td class='r'>13</td><td class='r'>0</td><td><span class='badge badge-sosp'>◐ Sospechosa</span></td></tr><tr data-i='26'><td class='muted'>27</td><td><a href='https://www.instagram.com/elantonyparra/' target='_blank'>elantonyparra</a></td><td><span class='sw sw-benjamin'></span>Benjamín</td><td class='r'>1</td><td class='r'>9</td><td class='r'>48</td><td class='r'>0</td><td><span class='badge badge-sosp'>◐ Sospechosa</span></td></tr><tr data-i='27'><td class='muted'>28</td><td><a href='https://www.instagram.com/juanmendoza7969/' target='_blank'>juanmendoza7969</a></td><td><span class='sw sw-benjamin'></span>Benjamín</td><td class='r'>1</td><td class='r'>4</td><td class='r'>12</td><td class='r'>0</td><td><span class='badge badge-sosp'>◐ Sospechosa</span></td></tr></tbody></table></div>
   <div class="pager" id="pager"><button id="prev">‹ Anterior</button><span id="pinfo"></span><button id="next">Siguiente ›</button></div>
 </section>
 <script>
@@ -255,5 +274,5 @@ footer { color:var(--ink2); font-size:12px; margin-top:8px }
 })();
 </script>
 <footer>"Votos sin cuentas falsas" = votos oficiales menos la proporción de comentarios de cuentas falsas en lo analizado (estimación).
-Fuente: comentarios descargados con Instaloader (91.596 hasta ahora).</footer>
+Fuente: comentarios descargados con Instaloader (92.725 hasta ahora).</footer>
 </main></body></html>
