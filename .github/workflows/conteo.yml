@@ -26,10 +26,6 @@ jobs:
           python-version: "3.12"
       - run: pip install -q instaloader==4.16.1
       - name: Leer cada 5 minutos
-        env:
-          IG_USER: ${{ secrets.IG_USER }}
-          IG_SESSIONID: ${{ secrets.IG_SESSIONID }}
-          IG_CSRFTOKEN: ${{ secrets.IG_CSRFTOKEN }}
         run: |
           git config user.name "gc27-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
