@@ -25,7 +25,9 @@ def leer(L):
 
 votos, fuente = None, None
 sid = os.environ.get("IG_SESSIONID", "").strip()
-if sid:
+# Si la sesion falla una vez, no se vuelve a intentar en toda la corrida (no insistir con la cuenta).
+SIN_SESION = os.environ.get("GC27_SIN_SESION", "/tmp/gc27_sin_sesion")
+if sid and not os.path.exists(SIN_SESION):
     try:
         L = instaloader.Instaloader(quiet=True, max_connection_attempts=2)
         L.load_session(os.environ.get("IG_USER", "cuenta"), {
@@ -35,7 +37,8 @@ if sid:
         })
         votos, fuente = leer(L), "sesion"
     except Exception as e:
-        print(f"Sesion fallo ({type(e).__name__}: {e}); leo sin sesion")
+        print(f"Sesion fallo ({type(e).__name__}: {e}); leo sin sesion el resto de la corrida")
+        open(SIN_SESION, "w").close()
 
 if votos is None:
     try:

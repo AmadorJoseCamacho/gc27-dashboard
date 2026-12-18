@@ -15,10 +15,10 @@ concurrency:
 env:
   GC27_DATOS: ${{ github.workspace }}/_datos
   DATA_KEY: ${{ secrets.DATA_KEY }}
-  IG_USER: ${{ secrets.IG_USER }}
-  IG_SESSIONID: ${{ secrets.IG_SESSIONID }}
-  IG_CSRFTOKEN: ${{ secrets.IG_CSRFTOKEN }}
   GH_TOKEN: ${{ github.token }}
+  # Sin sesion de Instagram: la cuenta secundaria solo la usa el conteo (cada 15 min),
+  # para no volver a bloquearla. Bajar comentarios y revisar perfiles quedan apagados.
+  GC27_BAJAR: "no"
 
 jobs:
   etl:
@@ -40,14 +40,14 @@ jobs:
           python etl/boveda.py abrir /tmp/datos.enc "$GC27_DATOS"
 
       - name: Bajar comentarios nuevos
-        if: env.IG_SESSIONID != ''
+        if: env.GC27_BAJAR == 'si'
         continue-on-error: true
         run: |
           python etl/bajar_comentarios.py benjamin --minutos 25
           python etl/bajar_comentarios.py juda --minutos 25
 
       - name: Revisar perfiles nuevos
-        if: env.IG_SESSIONID != ''
+        if: env.GC27_BAJAR == 'si'
         continue-on-error: true
         working-directory: etl
         run: |

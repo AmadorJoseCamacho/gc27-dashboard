@@ -25,7 +25,13 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q instaloader==4.16.1
-      - name: Leer cada 5 minutos
+      # Con sesion de la cuenta secundaria: una lectura cada 15 min (carga minima para la cuenta).
+      # Si la sesion falla, sigue sin sesion cada 5 min (~2.000 votos menos por tribu).
+      - name: Leer votos
+        env:
+          IG_USER: ${{ secrets.IG_USER }}
+          IG_SESSIONID: ${{ secrets.IG_SESSIONID }}
+          IG_CSRFTOKEN: ${{ secrets.IG_CSRFTOKEN }}
         run: |
           git config user.name "gc27-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -38,7 +44,7 @@ jobs:
                 for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
               fi
             fi
-            sleep 300
+            if [ -n "$IG_SESSIONID" ] && [ ! -f /tmp/gc27_sin_sesion ]; then sleep 900; else sleep 300; fi
           done
       - name: Relanzar
         if: always()
