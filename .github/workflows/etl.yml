@@ -16,9 +16,9 @@ env:
   GC27_DATOS: ${{ github.workspace }}/_datos
   DATA_KEY: ${{ secrets.DATA_KEY }}
   GH_TOKEN: ${{ github.token }}
-  # Sin sesion de Instagram: la cuenta secundaria solo la usa el conteo (cada 15 min),
-  # para no volver a bloquearla. Bajar comentarios y revisar perfiles quedan apagados.
-  GC27_BAJAR: "no"
+  # Muestra horaria (carga minima para la cuenta secundaria): 30 paginas mas recientes
+  # por tribu y hasta 10 perfiles, con pausas de 10 s; se corta al primer aviso de Instagram.
+  GC27_BAJAR: "si"
 
 jobs:
   etl:
@@ -42,16 +42,24 @@ jobs:
       - name: Bajar comentarios nuevos
         if: env.GC27_BAJAR == 'si'
         continue-on-error: true
-        run: |
-          python etl/bajar_comentarios.py benjamin --minutos 25
-          python etl/bajar_comentarios.py juda --minutos 25
+        timeout-minutes: 15
+        env:
+          IG_USER: ${{ secrets.IG_USER }}
+          IG_SESSIONID: ${{ secrets.IG_SESSIONID }}
+          IG_CSRFTOKEN: ${{ secrets.IG_CSRFTOKEN }}
+        working-directory: etl
+        run: python bajar_comentarios.py --muestra 30
 
       - name: Revisar perfiles nuevos
         if: env.GC27_BAJAR == 'si'
         continue-on-error: true
+        timeout-minutes: 10
+        env:
+          IG_USER: ${{ secrets.IG_USER }}
+          IG_SESSIONID: ${{ secrets.IG_SESSIONID }}
+          IG_CSRFTOKEN: ${{ secrets.IG_CSRFTOKEN }}
         working-directory: etl
-        run: |
-          python -c "import cuentas_falsas as cf; cf.revisar_faltantes(cf.cargar_comentarios()['username'].unique().tolist(), None, cf.ids_por_usuario(), minutos=15)"
+        run: python -c "import cuentas_falsas as cf; cf.revisar_suave(10)"
 
       - name: Regenerar tablero
         working-directory: etl

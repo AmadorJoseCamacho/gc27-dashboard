@@ -395,7 +395,8 @@ details summary {{ cursor:pointer; margin-top:10px; font-size:13px }}
 }})();
 </script>
 <footer>"Votos sin cuentas falsas" = votos oficiales menos la proporción de comentarios de cuentas falsas en lo analizado (estimación).
-Fuente: comentarios descargados con Instaloader ({fmt(len(df))} hasta ahora).</footer>
+Fuente: comentarios descargados con Instaloader ({fmt(len(df))} hasta ahora).
+Desde el 19-12 se suma cada hora una <b>muestra</b> de los ~450 comentarios más recientes por tribu: top de comentaristas y cuentas falsas son una muestra, no el total.</footer>
 </main></body></html>"""
 
 

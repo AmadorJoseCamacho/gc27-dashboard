@@ -131,7 +131,55 @@ def recorrer(ctx, w, f, vistos, nombre, shortcode, limite):
                 return True
 
 
+def muestra(paginas, pausa=10):
+    """Muestra horaria: las `paginas` mas recientes de cada tribu, con pausa entre consultas.
+    No toca el cursor del recorrido completo. Se detiene al primer aviso de Instagram."""
+    L = sesion.suave()
+    ctx = L.context
+    vistos = ids_ya_bajados()
+    print(f"Comentarios ya bajados: {len(vistos):,} | muestra de {paginas} paginas por tribu")
+    for nombre, sc in POSTS.items():
+        salida = os.path.join(CARPETA, f"comentarios_{nombre}.csv")
+        nuevo = not os.path.exists(salida)
+        antes = len(vistos)
+        with open(salida, "a", encoding="utf-8", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=COLUMNAS)
+            if nuevo:
+                w.writeheader()
+            try:
+                post = Post.from_shortcode(ctx, sc)
+                url = f"api/v1/media/{post.mediaid}/comments/"
+                min_id = None
+                for _ in range(paginas):
+                    time.sleep(pausa)
+                    params = {"can_support_threading": "true", "permalink_enabled": "false"}
+                    if min_id:
+                        params["min_id"] = min_id
+                    data = ctx.get_iphone_json(url, params)
+                    for nodo in data.get("comments", []):
+                        pk = str(nodo["pk"])
+                        if pk not in vistos:
+                            w.writerow(fila(nombre, nodo))
+                            vistos.add(pk)
+                        for r in nodo.get("preview_child_comments", []) or []:
+                            if str(r["pk"]) not in vistos:
+                                w.writerow(fila(nombre, r, parent_id=pk))
+                                vistos.add(str(r["pk"]))
+                    f.flush()
+                    min_id = data.get("next_min_id")
+                    if not min_id:
+                        break
+            except Exception as e:
+                print(f"  {nombre}: Instagram freno la muestra ({type(e).__name__}: {e}); se detiene hasta la proxima hora")
+                print(f"  {nombre}: {len(vistos) - antes:,} comentarios nuevos")
+                return
+        print(f"  {nombre}: {len(vistos) - antes:,} comentarios nuevos")
+    print(f"Total: {len(vistos):,} comentarios.")
+
+
 def main():
+    if "--muestra" in sys.argv:
+        return muestra(int(sys.argv[sys.argv.index("--muestra") + 1]))
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     minutos = float(sys.argv[sys.argv.index("--minutos") + 1]) if "--minutos" in sys.argv else None
     if minutos:

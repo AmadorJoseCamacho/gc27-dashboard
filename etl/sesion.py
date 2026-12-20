@@ -13,6 +13,22 @@ REALES = os.path.join(AQUI, "reales.txt")             # cuentas que confirmaste 
 USUARIO = os.environ.get("IG_USER") or "acajose_09"
 
 
+class Frenado(Exception):
+    """Instagram pidio esperar: se corta la corrida en vez de insistir."""
+
+
+class SinEspera(instaloader.RateController):
+    def sleep(self, secs):
+        raise Frenado(f"Instagram pide esperar {secs:.0f}s")
+
+
+def suave() -> instaloader.Instaloader:
+    """Instaloader con sesion que se detiene al primer aviso de Instagram (no espera ni reintenta)."""
+    L = instaloader.Instaloader(quiet=True, max_connection_attempts=1,
+                                rate_controller=lambda ctx: SinEspera(ctx))
+    return cargar(L)
+
+
 def cargar(L: instaloader.Instaloader, usuario: str = None) -> instaloader.Instaloader:
     sid = os.environ.get("IG_SESSIONID", "").strip()
     if sid:

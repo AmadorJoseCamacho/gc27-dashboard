@@ -51,6 +51,42 @@ def ids_por_usuario():
     return df.dropna(subset=["user_id"]).drop_duplicates("username").set_index("username")["user_id"].to_dict()
 
 
+def revisar_suave(maximo=10, pausa=10):
+    """Revisa hasta `maximo` perfiles nuevos (los mas recientes primero), con pausa,
+    y se detiene al primer aviso de Instagram."""
+    import instaloader
+    hechos = set(pd.read_csv(CACHE, dtype=str)["username"]) if os.path.exists(CACHE) else set()
+    faltan = [u for u in cargar_comentarios()["username"].unique().tolist()[::-1] if u not in hechos][:maximo]
+    print(f"Perfiles ya revisados: {len(hechos)} | se revisan ahora: {len(faltan)}")
+    if not faltan:
+        return
+    ctx = sesion.suave().context
+    ids = ids_por_usuario()
+    with open(CACHE, "a", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=COLS_CACHE)
+        for u in faltan:
+            time.sleep(pausa)
+            fila = {"username": u, "revisado": pd.Timestamp.now().isoformat()}
+            try:
+                try:
+                    p = instaloader.Profile.from_username(ctx, u)
+                except instaloader.exceptions.ProfileNotExistsException:
+                    if u not in ids:
+                        raise
+                    time.sleep(pausa)
+                    p = instaloader.Profile.from_id(ctx, int(ids[u]))
+                fila.update(seguidores=p.followers, seguidos=p.followees, posts=p.mediacount,
+                            privada=p.is_private, existe=True)
+            except instaloader.exceptions.ProfileNotExistsException:
+                fila.update(existe=False)
+            except Exception as e:
+                print(f"  Instagram freno la revision en {u} ({type(e).__name__}); sigue la proxima hora")
+                return
+            w.writerow(fila)
+            f.flush()
+    print(f"  revisados {len(faltan)}")
+
+
 def revisar_faltantes(usuarios, usuario_ig, ids=None, minutos=None):
     limite = time.time() + minutos * 60 if minutos else None
     import instaloader
